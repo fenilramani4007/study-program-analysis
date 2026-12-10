@@ -12,7 +12,7 @@ import pandas as pd
 
 from scoring import DATA, NOT_NEW, PROJECT_DIR, criterion_scores, rank_score, raw_values, total
 
-TREND, NC, COMP = "german_change_5y_pct", "nc_share_pct", "bavaria_public_programmes"
+TREND, NC, COMP, JOBS = "german_change_5y_pct", "nc_share_pct", "bavaria_public_programmes", "jobs_value"
 
 
 def real_programme_size():
@@ -39,6 +39,12 @@ def variants(raw):
     yield "no borrowed trend for Games", no_games
     yield "no borrowed trend for Cybersecurity, Games", raw.assign(
         **{TREND: raw[TREND].drop(["Cybersecurity", "Games"])})
+    # Job ads depend on the search word: use the word with the most ads per field (data/manual/job_search_terms.csv)
+    terms = pd.read_csv(PROJECT_DIR / "data" / "manual" / "job_search_terms.csv", sep=";")
+    yield "jobs: best of several search words", raw.assign(**{JOBS: terms.groupby("candidate")["ads"].max()})
+    no_games_jobs = raw.copy()
+    no_games_jobs.loc["Games", JOBS] = 0
+    yield "jobs: Games only developer ads (0)", no_games_jobs
 
 
 def ranking(data, module_points=False):

@@ -167,5 +167,5 @@ third company. One Gemini run had to be repeated because it was not independent 
 ## 4. Final verdict after Step 5 & Step 6
 
 1. **Cybersecurity is confirmed as Rank #1 (65.8 points, 3 of 3 criteria):** Adding German job-market data (`47` ads on `stellenmarkt.de`, 2nd among the 6 candidates) lifts Cybersecurity from 3rd place (preliminary) to 1st place overall—matching all 9 AI runs across ChatGPT, Claude, and Gemini.
-2. **Stability:** Cybersecurity finishes Rank #1 in **5 of 8** weight-sensitivity versions (`scores_sensitivity.csv`) and **6 of 11** data-variant robustness tests (`robustness.csv`), followed by Games (56.7 pts, #2) and Robotics (55.8 pts, #3, borderline module reuse at 83 %).
+2. **Stability:** Cybersecurity finishes Rank #1 in **12 of 18** tests (5 of 8 weight versions in `scores_sensitivity.csv`, 7 of 10 data variants in `robustness.csv`, including 9 other job search words) and is never lower than 3rd, followed by Games (56.7 pts, #2) and Robotics (55.8 pts, #3, borderline module reuse at 83 %).
 3. **Where the LLMs fell short:** None of the models had a valid source for OTH first-year intake numbers, and their competition counts varied widely depending on whether private, distance-learning, or Master programmes were mixed in.
