@@ -1,6 +1,6 @@
 # Documentation: method, results, limitations
 
-Status: 10.12.2026. All four steps of the data analysis are done. Open: the design of the recommended programme and the report.
+Status: 10.12.2026. All steps of the data analysis and the semester plan of the recommended programme are done. Open: the report.
 
 ## 1. Approach
 
@@ -211,6 +211,41 @@ than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotic
 Energieinformatik are never first. **Less solid:** Robotics wins when demand is left out or measured
 differently, and Games wins when competition counts more. Tests: `scores_sensitivity.csv`, `robustness.csv`.
 
+### What the programme could look like
+
+To show that Cybersecurity (B.Sc.) is realistic for EMI, we placed all modules in a 7-semester plan
+(`data/manual/semester_plan_cybersecurity.csv`, checked by `src/semester_plan.py`). The frame comes from
+the public EMI module handbooks: 210 ECTS, modules of 5 ECTS, practical semester in semester 5,
+Bachelorseminar and Bachelorarbeit in semester 7, 15 ECTS of electives.
+
+| Semester | Modules (new modules in **bold**) | ECTS |
+|---|---|---|
+| 1 (winter) | Programmierung 1, Mathematik 1, Informatik Grundlagen, Grundlagen digitaler Systeme, Informationssicherheit, Computernetzwerke, Internet Technologies (3) | 33 |
+| 2 (summer) | Programmierung 2, Mathematik 2, Betriebssysteme, Datenbanksysteme, Web-Technologies, Informationsethik und Technikphilosophie (+ security part) | 30 |
+| 3 (winter) | Algorithmen und Datenstrukturen, Software Engineering 1, Codierungstheorie und Kryptologie, Theoretische Informatik, **Sichere Systeme**, **Sichere Netzwerkarchitekturen** | 30 |
+| 4 (summer) | Stochastik, Software Engineering 2, Kryptographie (+ network protocols), **Softwaresicherheit & Security Testing**, BigData Cloud & NoSQL, Embedded | 30 |
+| 5 (winter) | Practical phase with seminar (22), business basics (5) | 27 |
+| 6 (summer) | **Security Architektur & Engineering**, **KI in der IT-Sicherheit**, **Ethical-Hacking-Projekt**, Projektmanagement und agile Entwicklungsmethoden (+ security risk part), 2 electives | 30 |
+| 7 (winter) | **Incident Response und Netzwerkmonitoring**, **Recht für IT-Sicherheit und Datenschutz**, 1 elective, Bachelorseminar (3), Bachelorarbeit (12) | 30 |
+
+![Semester plan](../figures/fig8_semester_plan.png)
+
+- **Reuse:** 120.5 of the 168 taught ECTS are modules EMI already teaches (72 %, "partly" modules count half),
+  within the official 40–80 %. The share is higher than the 64 % of the module review because the plan also
+  uses EMI's own basics (e.g. Betriebssysteme, Theoretische Informatik) and electives.
+- **New:** 8 modules (40 ECTS): the 7 security modules from the review plus a hacking project taken from
+  the THI benchmark (it can use the format of EMI's existing Software-Projekt). For project management we
+  use EMI's existing module and only add a part on security risks. All come in semesters 3–7, so the first new modules
+  are needed one year after the first intake, and the last ones three years after.
+- **Checks in the script:** 210 ECTS in total; every module sits in a semester in which EMI teaches it
+  (term of every reused module checked in the EMI timetables SS 2026 and WS 2026/27); every module of the
+  review appears in the plan. Web-Technologies is taught only in summer, so it moved to semester 2 and
+  Computernetzwerke (taught in both terms) to semester 1.
+- **Staff:** EMI already teaches security in its Master programmes (Cybersicherheit, AI Security and Privacy,
+  Grundlagen der Informationssicherheit & Funktionalen Sicherheit, Moderne Anwendungen der Kryptographie).
+  These show that the know-how is at the faculty and can serve as electives or as a base for the new modules.
+- **Open:** semester 1 has 33 ECTS and semester 5 has 27, as the 3-ECTS English module does not fit elsewhere.
+
 ## 5. Comparison with the AI answers
 
 | AI answer | Our data |
@@ -247,9 +282,9 @@ The verdict for each AI claim is in `baseline/summary.md`.
 | Ranks hide distances | A small lead counts as much as a large one | Raw values are in `scores.csv` |
 | Equal weights are our choice | Other weights change the order | Sensitivity test above |
 | A private Cybersecurity programme exists in Amberg itself (FOM) | Competes for local students | Not counted (public only), named here |
+| The semester plan is our own draft | EMI may order modules differently or need more lab time | Built only from the public module handbooks; every placement can be checked in the plan file |
 | Candidates come from the AI answers | A field the AIs missed would not be scored | Searched all Destatis subjects with at least 500 first-years: no strong extra candidate for EMI |
 
 ## 7. Still open
 
-1. Design of the recommended programme: semester plan with reused and new EMI modules.
-2. Final report (at most 10 pages).
+1. Final report (at most 10 pages).

@@ -1,0 +1,39 @@
+semester;module;ects;status;emi_term;note
+1;Programmierung 1;5;reused;WS;
+1;Mathematik 1;5;reused;WS;
+1;Informatik Grundlagen;5;reused;WS;module of the EMI KI programme
+1;Grundlagen digitaler Systeme;5;reused;WS;extra EMI module, not in the review
+1;Informationssicherheit;5;reused;WS;
+1;Computernetzwerke;5;reused;WS;taught in winter (3rd sem. of other EMI programmes) and in summer
+1;Internet Technologies;3;reused;WS;EMI first-semester English module
+2;Programmierung 2;5;reused;SS;
+2;Mathematik 2;5;reused;SS;
+2;Betriebssysteme;5;reused;SS;extra EMI module, not in the review
+2;Datenbanksysteme;5;reused;SS;
+2;Web-Technologies;5;reused;SS;module of the EMI KI programme, taught only in summer
+2;Informationsethik und Technikphilosophie;5;partly;SS;needs a part on internal and external security
+3;Algorithmen und Datenstrukturen;5;reused;WS;
+3;Software Engineering 1;5;reused;WS;
+3;Grundlagen der Codierungstheorie und Kryptologie;5;reused;WS;
+3;Theoretische Informatik;5;reused;WS;extra EMI module, not in the review
+3;Sichere Systeme;5;new;;
+3;Sichere Netzwerkarchitekturen und Sicherheit vernetzter Anwendungen;5;new;;
+4;Stochastik;5;reused;SS;extra EMI module, not in the review
+4;Software Engineering 2;5;reused;SS;extra EMI module, not in the review
+4;Kryptographie;5;partly;SS;needs a part on network security protocols
+4;Softwaresicherheit & Security Testing;5;new;;
+4;BigData, Cloud & NoSQL;5;reused;SS;module of the EMI KI programme
+4;Embedded;5;reused;SS;extra EMI module, not in the review
+5;Praxisphase und Praxisseminar;22;frame;;practical semester, same as other EMI programmes
+5;Praxisbegleitende Lehrveranstaltung (Betriebswirtschaftliche Grundlagen);5;frame;;
+6;Security Architektur & Security Engineering;5;new;;
+6;Grundlagen Künstliche Intelligenz und deren Anwendung in der IT-Sicherheit;5;new;;can build on the EMI KI programme
+6;Ethical-Hacking-Projekt;5;new;;team project, uses the EMI project module format
+6;Projektmanagement und agile Entwicklungsmethoden;5;partly;SS;existing EMI module, needs a part on security risk and quality management
+6;Wahlpflichtmodul 1;5;elective;;chosen from the existing EMI elective list
+6;Wahlpflichtmodul 2;5;elective;;chosen from the existing EMI elective list
+7;Incident Response und Netzwerkmonitoring;5;new;;
+7;Recht für IT-Sicherheit und Datenschutz;5;new;;
+7;Wahlpflichtmodul 3;5;elective;;chosen from the existing EMI elective list
+7;Bachelorseminar;3;frame;;
+7;Bachelorarbeit;12;frame;;

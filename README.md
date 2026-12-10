@@ -6,7 +6,7 @@ Informatik (EMI).
 **Question:** Which new Bachelor programme would attract students and fit EMI, and does public data
 support what AI chatbots recommend?
 
-**Status (10.12.2026):** data analysis finished. Open: design of the recommended programme and the report.
+**Status (10.12.2026):** data analysis and semester plan finished. Open: the report.
 
 **Answer:** Cybersecurity (65.8 points of 100), ahead of Games (56.7) and Robotics (55.8). It is first in 12
 of 18 tests and never lower than 3rd, so our data confirms the AI answers (9 of 9 put Cybersecurity first).
@@ -14,6 +14,9 @@ Its strengths: a strong job market, Cybersecurity programmes attract about as ma
 the same university, no public programme in the Oberpfalz, and EMI can reuse about 64 % of the modules
 (the task allows 40–80 %). Its weak points: student numbers are not growing, and EMI would have to build
 7 new security modules.
+
+A 7-semester plan (210 ECTS) shows how EMI could run it: 72 % of the taught credit points are modules
+EMI already has, and 8 new modules start from semester 3 on (documentation, section 4).
 
 - Method, results and limitations: [docs/documentation.md](docs/documentation.md)
 - AI answers and their claims: [baseline/summary.md](baseline/summary.md)
@@ -26,6 +29,7 @@ The cleaned data is in `data/processed/`, so the scores and charts work without 
 ```
 pip install -r requirements.txt
 python src/scoring.py
+python src/semester_plan.py
 python src/charts.py
 ```
 
@@ -37,11 +41,11 @@ To rebuild the data, run the scripts in this order:
 | 3 Demand | `genesis_download.py`, `genesis_clean.py`, `demand_analysis.py`, `admission_caps.py` | free Destatis GENESIS token in `.env` (`GENESIS_TOKEN=...`) |
 | 4 Competition | `competition_analysis.py`, `competition_public.py` | – |
 | 5 Job market | `job_market.py` | – |
-| 6 Scores, 7 Charts | `scoring.py`, `robustness.py`, `charts.py` | results of the steps above |
+| 6 Scores, 8 Plan, 7 Charts | `scoring.py`, `robustness.py`, `semester_plan.py`, `charts.py` | results of the steps above |
 
 Tables made by hand, each row with its source: `data/manual/module_review.csv` (module reuse),
 `programme_intake.csv` and `programme_trends.csv` (real student numbers), `programme_supply_germany.csv`
-(programmes in Germany), `job_search_terms.csv` (job ads for other search words) and `professor_areas.csv`
-(subject areas of EMI's professors, no names).
+(programmes in Germany), `job_search_terms.csv` (job ads for other search words), `professor_areas.csv`
+(subject areas of EMI's professors, no names) and `semester_plan_cybersecurity.csv` (7-semester plan).
 
 Never commit `.env` or anything in `data/raw/`.
