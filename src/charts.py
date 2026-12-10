@@ -10,6 +10,7 @@ Output: figures/*.png (150 dpi, for the report and slides)
   fig5_admission_caps.png        official first-year caps of capped programmes, WS 2026/27 (Step 3c)
   fig6_job_market.png            job ads per field on one German job portal (Step 5)
   fig7_final_scores.png          total score of the new candidates, split by criterion (Step 6)
+  fig8_semester_plan.png         credit points per semester of the Cybersecurity plan, by status (Step 8)
 
 Design rules (so the charts are readable and colour-blind safe):
   - colours: a tested palette in a fixed order (checked with a colour-blindness validator);
@@ -207,6 +208,32 @@ def fig7_final_scores():
            "fig7_final_scores.png")
 
 
+def fig8_semester_plan():
+    s = pd.read_csv(DATA / "semester_plan_summary.csv").sort_values("semester", ascending=False)
+    parts = [("reused", "EMI teaches it", BLUE), ("partly", "EMI teaches most of it", YELLOW),
+             ("elective", "EMI electives", AQUA), ("new", "New module", ORANGE),
+             ("frame", "Practical semester, thesis", "#b3b3b3")]
+    labels = "Semester " + s["semester"].astype(str)
+    fig, ax = plt.subplots(figsize=(9, 0.5 * len(s) + 2.6))
+    left = pd.Series(0.0, index=s.index)
+    for col, label, colour in parts:
+        ax.barh(labels, s[col], left=left, color=colour, height=0.6, edgecolor="white", linewidth=1.5, label=label)
+        left += s[col]
+    for y, v in zip(labels, s["total"]):
+        ax.text(v, y, f"  {v}", va="center", fontsize=9, color=TEXT)
+    ax.set_xlim(0, 36)
+    ax.set_xlabel("ECTS credit points")
+    ax.tick_params(axis="y", length=0, labelcolor=TEXT)
+    ax.grid(axis="y", visible=False)
+    ax.spines["left"].set_visible(False)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.18), frameon=False, ncols=3, fontsize=9)
+    finish(fig, ax, "New security modules come from semester 3 on; the basics are already taught at EMI",
+           "Cybersecurity (B.Sc.) at EMI: 7 semesters, 210 ECTS, credit points by status",
+           "Source: data/manual/semester_plan_cybersecurity.csv (checked by src/semester_plan.py). "
+           "Frame (practical semester, seminar, thesis) taken from the public EMI module handbooks.",
+           "fig8_semester_plan.png")
+
+
 if __name__ == "__main__":
     first = pd.read_csv(DATA / "first_year_by_subject.csv")
     fig1_demand_index(first)
@@ -216,3 +243,4 @@ if __name__ == "__main__":
     fig5_admission_caps()
     fig6_job_market()
     fig7_final_scores()
+    fig8_semester_plan()
