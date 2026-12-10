@@ -6,12 +6,14 @@ Informatik (EMI).
 **Question:** Which new Bachelor programme would attract students and fit EMI, and does public data
 support what AI chatbots recommend?
 
-**Status (07.12.2026):** preliminary. The job-market data (Step 5) is still missing.
+**Status (10.12.2026):** data analysis finished. Open: design of the recommended programme and the report.
 
-**Preliminary answer:** There is no clear winner yet. Games (65 points), Energieinformatik (63) and
-Cybersecurity (59) are close together. All 9 AI answers put Cybersecurity first; our data neither confirms
-nor refutes this. EMI could reuse enough of its modules for each of the three (64–79 %; the task allows
-about 40–80 %). The job-market data can decide between them.
+**Answer:** Cybersecurity (65.8 points of 100), ahead of Games (56.7) and Robotics (55.8). It is first in 12
+of 18 tests and never lower than 3rd, so our data confirms the AI answers (9 of 9 put Cybersecurity first).
+Its strengths: a strong job market, Cybersecurity programmes attract about as many students as Informatik at
+the same university, no public programme in the Oberpfalz, and EMI can reuse about 64 % of the modules
+(the task allows 40–80 %). Its weak points: student numbers are not growing, and EMI would have to build
+7 new security modules.
 
 - Method, results and limitations: [docs/documentation.md](docs/documentation.md)
 - AI answers and their claims: [baseline/summary.md](baseline/summary.md)
@@ -34,9 +36,12 @@ To rebuild the data, run the scripts in this order:
 | 2 Modules | `module_inventory.py`, `benchmark_download.py`, `benchmark_modules.py`, `module_reuse.py`, `module_fit.py` | EMI timetable PDFs in `data/raw/` (internal, not in this repo) |
 | 3 Demand | `genesis_download.py`, `genesis_clean.py`, `demand_analysis.py`, `admission_caps.py` | free Destatis GENESIS token in `.env` (`GENESIS_TOKEN=...`) |
 | 4 Competition | `competition_analysis.py`, `competition_public.py` | – |
+| 5 Job market | `job_market.py` | – |
 | 6 Scores, 7 Charts | `scoring.py`, `robustness.py`, `charts.py` | results of the steps above |
 
-Two tables were made by hand: `data/manual/module_review.csv` (module reuse) and
-`data/manual/programme_intake.csv` (real first-year numbers).
+Tables made by hand, each row with its source: `data/manual/module_review.csv` (module reuse),
+`programme_intake.csv` and `programme_trends.csv` (real student numbers), `programme_supply_germany.csv`
+(programmes in Germany), `job_search_terms.csv` (job ads for other search words) and `professor_areas.csv`
+(subject areas of EMI's professors, no names).
 
 Never commit `.env` or anything in `data/raw/`.

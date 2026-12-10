@@ -8,6 +8,8 @@ Output: figures/*.png (150 dpi, for the report and slides)
   fig3_module_reuse.png          share of a benchmark programme EMI can already teach (Step 2)
   fig4_competition_bavaria.png   public Bachelor programmes that already exist in Bavaria (Step 4)
   fig5_admission_caps.png        official first-year caps of capped programmes, WS 2026/27 (Step 3c)
+  fig6_job_market.png            job ads per field on one German job portal (Step 5)
+  fig7_final_scores.png          total score of the new candidates, split by criterion (Step 6)
 
 Design rules (so the charts are readable and colour-blind safe):
   - colours: a tested palette in a fixed order (checked with a colour-blindness validator);
@@ -169,6 +171,42 @@ def fig5_admission_caps():
                     "fig5_admission_caps.png", "First-year places")
 
 
+def fig6_job_market():
+    j = pd.read_csv(DATA / "job_market.csv")
+    j = j[j["candidate"] != "Informatik"].sort_values("jobs_value", ascending=False)
+    horizontal_bars(j["candidate"].tolist(), j["jobs_value"].tolist(),
+                    "Robotics and Cybersecurity have the most job ads",
+                    "Job ads on stellenmarkt.de for the field name (one search word per field), December 2026",
+                    "Source: stellenmarkt.de (src/job_market.py). Informatik (706 ads) not shown. "
+                    "Other search words change the numbers, e.g. IT-Sicherheit = 96 ads (data/manual/job_search_terms.csv).",
+                    "fig6_job_market.png", "Job ads")
+
+
+def fig7_final_scores():
+    s = pd.read_csv(DATA / "scores.csv").sort_values("total")
+    parts = [("score_demand", "Demand", BLUE), ("score_jobs", "Jobs", ORANGE), ("score_competition", "Competition", AQUA)]
+    fig, ax = plt.subplots(figsize=(9, 0.55 * len(s) + 2.2))
+    left = pd.Series(0.0, index=s.index)
+    for col, label, colour in parts:
+        part = s[col] / len(parts)                       # each criterion counts one third
+        ax.barh(s["candidate"], part, left=left, color=colour, height=0.6, edgecolor="white", linewidth=1.5,
+                label=label)
+        left += part
+    for y, v in zip(s["candidate"], s["total"]):
+        ax.text(v, y, f"  {v:.1f}", va="center", fontsize=9, color=TEXT)
+    ax.set_xlim(0, 100)
+    ax.set_xlabel("Points (each criterion counts one third)")
+    ax.tick_params(axis="y", length=0, labelcolor=TEXT)
+    ax.grid(axis="y", visible=False)
+    ax.spines["left"].set_visible(False)
+    ax.legend(loc="lower right", frameon=False, ncols=3)
+    finish(fig, ax, "Cybersecurity scores highest of the new programmes",
+           "Total score of the 6 new candidates, split by criterion",
+           "Source: scores.csv (src/scoring.py). Best candidate per criterion = 100, worst = 0. "
+           "Module reuse (40-80 %) is a check, not points.",
+           "fig7_final_scores.png")
+
+
 if __name__ == "__main__":
     first = pd.read_csv(DATA / "first_year_by_subject.csv")
     fig1_demand_index(first)
@@ -176,3 +214,5 @@ if __name__ == "__main__":
     fig3_module_fit()
     fig4_competition()
     fig5_admission_caps()
+    fig6_job_market()
+    fig7_final_scores()

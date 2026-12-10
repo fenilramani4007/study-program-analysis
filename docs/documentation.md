@@ -1,6 +1,6 @@
 # Documentation: method, results, limitations
 
-Status: 07.12.2026. **Preliminary: the job market (Step 5) is missing**, so the ranking can still change.
+Status: 10.12.2026. All four steps of the data analysis are done. Open: the design of the recommended programme and the report.
 
 ## 1. Approach
 
@@ -26,7 +26,10 @@ and a general one would not be really new.
 | Competition | studieren-studium.com, studis-online.de; 13 programme pages of Bavarian universities, checked by hand | number of programmes, NC (admission limit) |
 | Module reuse | EMI timetables SS 2026 and WS 2026/27, EMI module handbooks (May 2026); official curriculum of one real programme per candidate | reuse check |
 | OTH intake | annual report 2024/25, "Daten und Fakten" page, press release of 01.10.2026 | checking AI claims |
-| Job market | open (Step 5) | – |
+| Job market | stellenmarkt.de, one search word per field (10.12.2026); 9 other search words as a test | job ads per field |
+| Student numbers per programme | statistics of Universität des Saarlandes (2021–2025), Ruhr-Universität Bochum, TU Dortmund (2024–2025) | trend and size compared with Informatik (evidence, not scored) |
+| Programmes in Germany | studis-online.de today and in older copies on archive.org | how many Bachelor programmes exist, then and now |
+| EMI staff | public staff page of EMI (subject area of each professor, December 2026) | can EMI teach it? (counts only, no names) |
 
 **Rules for collecting data.** We checked each website's robots.txt, named our scripts honestly as a
 student project and waited between downloads. Two sources were left out because their robots.txt forbids
@@ -39,27 +42,30 @@ never the pages with lecturer names.
 | Criterion (one third each) | Measured by | Better |
 |---|---|---|
 | Demand | average of (a) change in German first-years 2019–2024 and (b) share of the hand-checked Bavarian programmes with an NC | higher |
-| Jobs | open (Step 5) | higher |
+| Jobs | job ads for the field name on stellenmarkt.de | more |
 | Competition | public, on-campus Bachelor programmes in Bavaria with the field in their name | fewer |
 
 On each criterion the best candidate gets 100 points and the worst 0; the others are spaced by rank.
-Missing values are left out, not guessed. Until Step 5 is done, demand and competition count half each.
+Missing values are left out, not guessed.
 
 **Module reuse is a check, not a score.** We measure which share of a similar programme EMI already teaches
 (partly covered modules count half). It should be about 40–80 %; up to 5 points outside counts as borderline.
 
-## 4. Preliminary results
+## 4. Results
 
-**There is no clear winner.** Games, Energieinformatik and Cybersecurity are close together.
+**Cybersecurity is the best candidate.** It is first with equal weights and in 12 of 18 tests, and never lower
+than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotics is slightly above).
 
-| Rank | Candidate | Demand | Competition | Total | Module reuse |
-|---|---|---|---|---|---|
-| 1 | Games | 50 | 80 | 65 | 79 % |
-| 2 | Energieinformatik | 25 | 100 | 63 | 74 % |
-| 3 | Cybersecurity | 88 | 30 | 59 | 64 % |
-| 4 | Data Science | 100 | 0 | 50 | 65 % |
-| 5 | Medizininformatik | 13 | 60 | 36 | 61 % |
-| 6 | Robotics | 38 | 30 | 34 | 83 % (borderline) |
+| Rank | Candidate | Demand | Jobs | Competition | Total | Module reuse |
+|---|---|---|---|---|---|---|
+| 1 | **Cybersecurity** | 88 | 80 | 30 | **65.8** | 64 % |
+| 2 | Games | 50 | 40 | 80 | 56.7 | 79 % |
+| 3 | Robotics | 38 | 100 | 30 | 55.8 | 83 % (borderline) |
+| 4 | Data Science | 100 | 60 | 0 | 53.3 | 65 % |
+| 5 | Energieinformatik | 25 | 0 | 100 | 41.7 | 74 % |
+| 6 | Medizininformatik | 13 | 20 | 60 | 30.8 | 61 % |
+
+![Final scores](../figures/fig7_final_scores.png)
 
 **How the method changed.** The ranking changed twice, and we want this to be visible:
 
@@ -70,6 +76,7 @@ Missing values are left out, not guessed. Until Step 5 is done, demand and compe
 2. **07.12.: scoring adapted to the official task.** Until then, more reusable modules meant more points.
    The task allows about 40–80 %, so 79 % is not better than 64 %. Module reuse became a check, and
    Informatik left the ranking. Cybersecurity rose from 5th to 3rd.
+3. **10.12.: job market added.** Cybersecurity has the second most job ads and rose to 1st.
 
 - **Demand:** German first-years in Informatik are stable (−1 % in 5 years). Mechatronik (−26 %), the
   energy subjects (−28 %) and Medizinische Informatik (−34 %) are shrinking. The growth in Informatik
@@ -133,48 +140,89 @@ Missing values are left out, not guessed. Until Step 5 is done, demand and compe
 
   ![Module fit](../figures/fig3_module_reuse.png)
 
+- **Jobs:** Robotics has the most ads for its field name (71), then Cybersecurity (47) and Data Science (45).
+  The numbers depend on the search word. With the usual German word "IT-Sicherheit", Cybersecurity has 96 ads,
+  more than any other field. Games has 22 ads for "games" but none for "Game Developer" or "Spieleentwicklung",
+  so most of its ads are probably not developer jobs. All search words: `data/manual/job_search_terms.csv`.
+
+  ![Job market](../figures/fig6_job_market.png)
+
+- **Student numbers across Germany.** No official statistic counts Cybersecurity, Data Science or Games
+  separately (checked in the Destatis subject list for WS 2025/26). So we read the student statistics of
+  universities that publish numbers per programme (`data/manual/programme_trends.csv`):
+
+  | University | Programme | Result |
+  |---|---|---|
+  | Universität des Saarlandes | Cybersicherheit (German + English) | 58 → 45 first-years (2021 → 2025), −22 % |
+  | Universität des Saarlandes | Data Science and AI | 44 → 37 first-years (2021 → 2025), −16 % |
+  | Ruhr-Universität Bochum | IT-Sicherheit vs Informatik | 128 vs 116 first-years (2025) |
+  | TU Dortmund | Data Science vs Informatik | 291 vs 2,653 Bachelor students (2025); both −1 to −4 % in a year |
+
+  Together with the table above: **where a university offers both, Cybersecurity attracts about as many students
+  as Informatik** (Bochum, Deggendorf, Ingolstadt). But single programmes are shrinking slowly, like
+  Informatik as a whole. So Cybersecurity attracts students, but its demand is not growing.
+
+- **Programmes in Germany** (`data/manual/programme_supply_germany.csv`, all providers): Cybersecurity
+  38 → 46 Bachelor programmes (Oct 2024 → Dec 2026, +21 %), Games 40 → 48 (Jun 2025 → Dec 2026, +20 %),
+  Data Science 81 → 85 (+5 %), Medizininformatik 30 → 29 (2023 → 2026), Informatik 401 → 368 (−8 %).
+  Universities keep opening Cybersecurity programmes, which means they expect students, but also more
+  competition across Germany.
+
+- **Can EMI teach it?** EMI's public staff page lists the subject area of each of its 37 professors. We
+  matched each area with the candidate fields (`data/manual/professor_areas.csv`, no names):
+
+  | Field | Professors whose area is the field | Professors with a related area |
+  |---|---|---|
+  | Data Science | 4 | 2 |
+  | Cybersecurity | 2 | 0 |
+  | Games | 1 | 6 |
+  | Robotics | 1 | 4 |
+  | Energieinformatik | 1 | 1 |
+  | Medizininformatik | 0 | 1 |
+
+  Two professors work directly in IT security, and OTH lists IT security as one of its research priorities
+  (projects on post-quantum security and a Cybersecurity Learning Lab with the Fraunhofer Academy). For the
+  7 new security modules this is a good start, but EMI would probably need at least one more professor.
+
 ### How stable is the ranking?
 
-| Test | First place | Games | Energieinformatik | Cybersecurity |
+| Test | First place | Cybersecurity | Games | Robotics |
 |---|---|---|---|---|
-| Equal weights | Games | 1 | 2 | 3 |
-| Demand counts double | Cybersecurity | 3 | 4 | 1 |
-| Competition counts double | Energieinformatik | 2 | 1 | 3 |
-| Only competition | Energieinformatik | 2 | 1 | 4 |
-| Only demand | Data Science | 3 | 5 | 2 |
-| Real distances instead of ranks | Cybersecurity | 2 | 3 | 1 |
-| All first-years instead of German ones only | Energieinformatik | 2 | 1 | 3 |
-| Without NC data | Games | 1 | 3 | 2 |
-| Demand = size of real programmes (table above) | Energieinformatik* | 2 | 1 | 4 |
-| All public directory entries counted | Cybersecurity | 2 | 3 | 1 |
-| No competition value for Energieinformatik | Games | 1 | 6 | 2 |
-| No borrowed trend for Games | Energieinformatik | 3 | 1 | 2 |
-| No borrowed trend for Games and Cybersecurity | Energieinformatik | 2 | 1 | 2 |
-| With Informatik in the ranking | Games | 1 | 2 | 3 |
+| Equal weights | Cybersecurity | 1 | 2 | 3 |
+| Demand counts double | Cybersecurity | 1 | 3 | 4 |
+| Jobs count double | Cybersecurity | 1 | 4 | 2 |
+| Competition counts double | Games | 2 | 1 | 4 |
+| Without demand | Robotics | 3 | 2 | 1 |
+| Without jobs | Games | 3 | 1 | 6 |
+| Without competition | Cybersecurity | 1 | 4 | 3 |
+| Real distances instead of ranks | Cybersecurity | 1 | 4 | 2 |
+| All first-years instead of German ones only | Cybersecurity | 1 | 2 | 5 |
+| Without NC data | Cybersecurity | 1 | 2 | 3 |
+| Demand = size of real programmes | Robotics | 2 | 3 | 1 |
+| All public directory entries counted | Cybersecurity | 1 | 2 | 4 |
+| No competition value for Energieinformatik | Cybersecurity | 1 | 2 | 3 |
+| No borrowed trend for Games | Cybersecurity | 1 | 4 | 2 |
+| No borrowed trend for Games and Cybersecurity | Robotics | 2 | 5 | 1 |
+| Jobs: best of several search words | Cybersecurity | 1 | 2 | 4 |
+| Jobs: Games only developer ads | Cybersecurity | 1 | 4 | 2 |
+| With Informatik in the ranking | Informatik | 2 | 3 | 4 |
 
-\* Energieinformatik has no demand value in this test, so it is judged on competition only.
+**Solid:** Cybersecurity is first in 12 of 18 tests and never lower than 3rd. Medizininformatik and
+Energieinformatik are never first. **Less solid:** Robotics wins when demand is left out or measured
+differently, and Games wins when competition counts more. Tests: `scores_sensitivity.csv`, `robustness.csv`.
 
-With the old method (points for module reuse), Games is first and Cybersecurity 5th; if Informatik is also
-ranked, Informatik is first and Cybersecurity still 5th.
-
-**Solid:** Games is in the top 3 in all 14 tests, Cybersecurity in 12 and Energieinformatik in 11.
-Medizininformatik and Robotics are never first.
-**Not solid:** who is first. Energieinformatik wins 6 tests, Games 4, Cybersecurity 3 and Data Science 1.
-Energieinformatik wins mainly because it has no competitors, although its subject has the second-weakest
-student trend. The job market can decide between them. Tests: `scores_sensitivity.csv`, `robustness.csv`.
-
-## 5. Comparison with the AI answers (so far)
+## 5. Comparison with the AI answers
 
 | AI answer | Our data |
 |---|---|
-| Cybersecurity first in 9 of 9 runs | Neither confirmed nor refuted: 3rd of 6, close to the top, and first in 3 of 14 tests |
-| High demand, argued mostly from the job market | Partly right: real Cybersecurity programmes do attract students. But the Informatik family as a whole stopped growing (−4 % in 2026) |
-| 30–80 first-years for Cybersecurity at OTH, without a source | Similar programmes have 30–50 (Kiel, Mainz, Ingolstadt, Deggendorf). 80 looks too high for a new programme; only big locations reach 160 or more |
-| EMI can reuse its modules for Cybersecurity | Right: about 64 % can be reused, within the allowed 40–80 %. Most security modules would be new |
+| Cybersecurity first in 9 of 9 runs | Confirmed: 1st of 6, and first in 12 of 18 tests |
+| High demand, argued mostly from the job market | Partly right: the job market is strong, and real programmes attract about as many students as Informatik. But demand is not growing: single programmes and the Informatik family are shrinking slowly |
+| 30–80 first-years for Cybersecurity at OTH, without a source | Similar programmes have 30–50 (Kiel, Mainz, Ingolstadt, Deggendorf, Saarbrücken). 80 looks too high for a new programme; only big locations reach well over 100 |
+| EMI can reuse its modules for Cybersecurity | Right: about 64 % can be reused, within the allowed 40–80 %. Most security modules would be new; 2 EMI professors work in the field |
 | 2–4 Energieinformatik programmes in Bavaria (Gemini) | We found none |
 | OTH first-years: 1,731 / 1,013 / 984 | 1,731 and 1,013 are correct but cover different periods. 984 could not be confirmed: the OTH page showed 974 on 06.12.2026 |
 
-The remaining claims are checked in `baseline/summary.md` once Step 5 is done.
+The verdict for each AI claim is in `baseline/summary.md`.
 
 ## 6. Limitations and how we addressed them
 
@@ -182,26 +230,26 @@ The remaining claims are checked in `baseline/summary.md` once Step 5 is done.
 |---|---|---|
 | The national statistics have no subject for Cybersecurity, Games or Data Science | Their demand is measured through related subjects. Cybersecurity simply gets the trend of Informatik | Marked each proxy as direct, partial or weak; added NC data as a second signal |
 | Destatis counts everyone in their first semester at a German university, including Master students from abroad | Part of the international growth in Informatik may be Master students, not Bachelor students | Used German students for the demand score |
-| OTH has many international students (2,433 of 4,667, WS 2026/27) | A score based on German students may miss part of OTH's market | Tested with all students: Energieinformatik and Games swap places, Cybersecurity stays 3rd |
+| OTH has many international students (2,433 of 4,667, WS 2026/27) | A score based on German students may miss part of OTH's market | Tested with all students: Cybersecurity stays first |
 | Only winter semesters | Absolute numbers are 15–20 % too low | Used trends, not totals |
 | G9 school reform: hardly any Abitur class in Bavaria in 2025 | The numbers for 2025 are misleading | Trends end in WS 2024/25 |
-| Few universities publish numbers per programme; ours come from different years and mix first-years, places and all students | Real intake is unknown for most programmes | Compared each programme only with Informatik at the same university; not used in the score. A cap is a planned number, and an NC depends on the places offered as well as on demand |
+| Few universities publish numbers per programme, and we could not ask universities ourselves; our numbers come from different years and mix first-years, places and all students | Real intake is unknown for most programmes; for Robotics, Games, Medizininformatik and Energieinformatik we found no recent numbers per programme | Compared each programme only with Informatik at the same university; not used in the score. A cap is a planned number, and an NC depends on the places offered as well as on demand |
 | TH Ingolstadt changed its caps on 16.11.2026 (text not online) and lists Cybersicherheit without an NC for WS 2027/28 | Its NC may be temporary | Noted in `admission_caps.csv` |
-| The NC share rests on 1–4 programmes per field | One programme can change the score | Tested without the NC data: Games first, Cybersecurity second. Data Science has no trend value, so its demand score rests on the NC share alone |
+| The NC share rests on 1–4 programmes per field | One programme can change the score | Tested without the NC data: Cybersecurity stays first. Data Science has no trend value, so its demand score rests on the NC share alone |
 | Competition counts come mainly from one website; 6 of the 70 Informatik entries could not be read | Counts may be incomplete | One name rule for all fields; missing programmes added by hand; Cybersecurity and Robotics checked against a second directory |
-| Energieinformatik has 0 competitors in our data | This can be a gap in the market or a sign that nobody wants it; its first-years fall by 28 % | Checked a second directory and a web search. Without this value Games is first |
-| Games demand is measured through Informatik and Medieninformatik | It may be too high | Tested without this trend: Games drops to 3rd |
+| Energieinformatik has 0 competitors in our data | This can be a gap in the market or a sign that nobody wants it; its first-years fall by 28 % | Checked a second directory and a web search. Without this value Cybersecurity stays first |
+| Games demand is measured through Informatik and Medieninformatik | It may be too high | Tested without this trend: Games drops to 4th |
 | The AI model Claude reviewed the module fit, with one curriculum per candidate. Only the security modules were also compared by content; the rest by name. Claude is also one of the models we compare | A similar name does not prove the same content or level, and the review is not independent | Every decision is listed in `data/manual/module_review.csv`; EMI has not confirmed it, but only the range of about 40–80 % matters, not the exact value |
 | A new programme may take students from EMI's existing ones (e.g. Data Science from KI, Games from Medieninformatik) | Fewer additional students than expected | Not scored; to be discussed in the report |
-| The reuse check looks at modules only | Staff, labs and overlap with other faculties (e.g. Mechatronik) are not scored | To be discussed with EMI |
+| The reuse check looks at modules only | Staff and labs are not scored | Counted the subject areas of EMI's professors (public staff page). A subject area does not show who has time to teach |
+| Job ads come from one portal on one day, with one search word per field | The numbers depend on the word: Cybersecurity has 47 ads for "cybersecurity" but 96 for "IT-Sicherheit" | Tested 9 other search words: Cybersecurity stays first |
+| The job counts are small (e.g. 8 for Medizininformatik) | Small differences change ranks | Ranks and real distances give the same winner |
 | Ranks hide distances | A small lead counts as much as a large one | Raw values are in `scores.csv` |
 | Equal weights are our choice | Other weights change the order | Sensitivity test above |
+| A private Cybersecurity programme exists in Amberg itself (FOM) | Competes for local students | Not counted (public only), named here |
 | Candidates come from the AI answers | A field the AIs missed would not be scored | Searched all Destatis subjects with at least 500 first-years: no strong extra candidate for EMI |
 
 ## 7. Still open
 
-1. Job-market data (Step 5), then final scores.
-2. Design of the recommended programme: semester plan with reused and new modules.
-3. Verdict for each AI claim in `baseline/summary.md`.
-4. Charts for the job market and the final scores.
-5. Final report (at most 10 pages).
+1. Design of the recommended programme: semester plan with reused and new EMI modules.
+2. Final report (at most 10 pages).

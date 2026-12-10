@@ -1,0 +1,38 @@
+subject_area;field;match;reason
+Media didactics, Educational Technology;;;teaching methods, no candidate field
+Landmanagement;;;surveying
+Medienproduktion und Medientechnik;Games;partly;media production is part of game production
+Deep Learning;Data Science;yes;core Data Science method
+Data Analytics;Data Science;yes;core Data Science topic
+Geodäsie;;;surveying
+Design und Produktion digitaler Medien;Games;partly;digital media design is part of game design
+Mensch-Computer-Interaktion, Künstliche Intelligenz, Informationsethik, Interaktive Systeme;Games;partly;interactive systems / HCI are used in game design
+Elektrotechnik, elektrische Messtechnik, angewandte Systemtechnik, Hochfrequenztechnik;;;general electrical engineering
+Visual Artificial Intelligence;Data Science;partly;image-based AI, part of Data Science
+Audio Production, Sound Design, Media Marketing, Music Theory, Psychoacoustics;Games;partly;sound design is part of game production
+Geoinformatics and Geodesy;;;surveying
+Machine Learning for Industrial Applications;Data Science;yes;core Data Science method
+Cybersecurity;Cybersecurity;yes;the field itself
+Video- und Studiotechnik;;;studio technology
+Media Informatics;Games;partly;media informatics is the usual home of game programming
+Geodata-Management and Geovisualization;;;surveying
+Design digitaler Medien;Games;partly;digital media design is part of game design
+Big Data and Cloud Computing for AI;Data Science;yes;core Data Science topic
+Intelligente mobile Systeme;Robotics;yes;mobile robots
+Digitale Signalverarbeitung und Nachrichtentechnik;;;communications engineering
+Visual Computing;Games;yes;computer graphics is the core of game engineering
+Eingebettete Intelligenz;Robotics;partly;embedded AI is used in robots
+Informatik, Programmierung, Verteilte Systeme;;;general computer science (needed by every candidate)
+Elektrische, vernetzte, automatisierte Mobilität;Robotics;partly;automated vehicles are close to robotics
+Embedded Systems, Digitaltechnik, Digitaler Systementwurf, Informatik 1;Robotics;partly;embedded systems are used in robots
+Software Engineering und Didaktik der Informatik;;;general computer science
+Educational technologies in companies;;;teaching methods
+IT Security and Computer Networks;Cybersecurity;yes;the field itself
+Electrical Power Engineering;Energieinformatik;yes;energy systems are the core of Energieinformatik
+Media Informatics, Mobile Computing, Natural Language Processing;Data Science;partly;NLP is a Data Science / AI method
+Mathematics and didactics of mathematics;;;basics for all fields
+Elektrotechnik, Elektronik, Schaltungstechnik;;;general electrical engineering
+Automation technology and industrial communication;Robotics;partly;automation is close to robotics
+Medienlehre und Mediengestaltung, Kommunikationsdesign, Content-Entwicklung;;;media design, not games-specific
+Cyberphysical Systems, Design of Intelligent Medical Systems, Project management;Medizininformatik;partly;intelligent medical systems
+Elektrische Antriebe, Leistungselektronik, Modellbasierte Softwareentwicklung;Energieinformatik;partly;power electronics is part of energy systems
