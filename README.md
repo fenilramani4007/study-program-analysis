@@ -39,6 +39,7 @@ To rebuild the data, run the scripts in this order:
 |---|---|---|
 | 2 Modules | `module_inventory.py`, `benchmark_download.py`, `benchmark_modules.py`, `module_reuse.py`, `module_fit.py` | EMI timetable PDFs in `data/raw/` (internal, not in this repo) |
 | 3 Demand | `genesis_download.py`, `genesis_clean.py`, `demand_analysis.py`, `admission_caps.py` | free Destatis GENESIS token in `.env` (`GENESIS_TOKEN=...`) |
+| 3 Demand in Bavaria (check) | `bavaria_reports.py` | 6 public Excel reports of the Bavarian statistics office in `data/raw/bavaria_reports/` (download links in the script) |
 | 4 Competition | `competition_analysis.py`, `competition_public.py` | – |
 | 5 Job market | `job_market.py` | – |
 | 6 Scores, 8 Plan, 7 Charts | `scoring.py`, `robustness.py`, `semester_plan.py`, `charts.py` | results of the steps above |
