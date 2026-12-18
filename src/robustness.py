@@ -51,6 +51,10 @@ def variants(raw):
     supply = pd.read_csv(PROJECT_DIR / "data" / "manual" / "programme_supply_germany.csv", sep=";")
     germany = supply.sort_values("date").groupby("candidate")["bachelor_offers"].last()
     yield "competition: programmes in all of Germany", raw.assign(**{COMP: germany.reindex(raw.index)})
+    levels = pd.read_csv(DATA / "competition_levels.csv", index_col=0)        # competition_levels.py
+    yield "competition: within 100 km of Amberg", raw.assign(**{COMP: levels["near_100km"].reindex(raw.index)})
+    three = levels[["near_100km", "bavaria", "germany_all_providers"]].rank().mean(axis=1)
+    yield "competition: near, Bavaria and Germany together", raw.assign(**{COMP: three.reindex(raw.index)})
 
 
 def bavarian_trend(national):
