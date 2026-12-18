@@ -45,6 +45,38 @@ def variants(raw):
     no_games_jobs = raw.copy()
     no_games_jobs.loc["Games", JOBS] = 0
     yield "jobs: Games only developer ads (0)", no_games_jobs
+    # Added 18.12.2026: new data from the second search for sources
+    yield "demand: Bavarian trend where known", raw.assign(**{TREND: bavarian_trend(raw[TREND])})
+    yield "demand: international first-years", raw.assign(**{TREND: international_trend().reindex(raw.index)})
+    supply = pd.read_csv(PROJECT_DIR / "data" / "manual" / "programme_supply_germany.csv", sep=";")
+    germany = supply.sort_values("date").groupby("candidate")["bachelor_offers"].last()
+    yield "competition: programmes in all of Germany", raw.assign(**{COMP: germany.reindex(raw.index)})
+
+
+def bavarian_trend(national):
+    """German first-years in Bavaria, WS 2019/20 -> 2024/25 (bavaria_reports.py). The report has only
+    Informatik (stands for Cybersecurity and Games) and Medizinische Informatik; the others keep the national trend."""
+    b = pd.read_csv(DATA / "bavaria_first_years.csv").pivot(index="ws_year", columns="subject",
+                                                            values="first_years_german")
+    change = 100 * (b.loc[2024] / b.loc[2019] - 1)
+    trend = national.copy()
+    for cand in ["Cybersecurity", "Games"]:
+        trend[cand] = change["Informatik"]
+    trend["Medizininformatik"] = change["Medizinische Informatik"]
+    return trend
+
+
+def international_trend():
+    """International first-years in Germany 2019 -> 2024, with the same proxy subjects as the demand step.
+    Data Science gets none: the table has no numbers for its proxy subject (Statistik) from 2016 to 2019."""
+    from demand_analysis import PROXIES
+    d = pd.read_csv(DATA / "first_year_by_subject.csv")
+    d = d[(d["region"] == "Deutschland") & (d["nationality"] == "foreign")]
+    out = {}
+    for cand, (codes, _, _) in PROXIES.items():
+        s = d[d["subject_code"].isin(codes)].groupby("ws_year")["first_year_students"].sum()
+        out[cand] = 100 * (s[2024] / s[2019] - 1) if s.get(2019) else float("nan")
+    return pd.Series(out)
 
 
 def ranking(data, module_points=False):
