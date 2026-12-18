@@ -29,6 +29,7 @@ and a general one would not be really new.
 | Job market | stellenmarkt.de, one search word per field (10.12.2026); 9 other search words as a test | job ads per field |
 | Student numbers per programme | statistics of Universität des Saarlandes (2021–2025), Ruhr-Universität Bochum, TU Dortmund (2024–2025) | trend and size compared with Informatik (evidence, not scored) |
 | Programmes in Germany | studis-online.de today and in older copies on archive.org | how many Bachelor programmes exist, then and now |
+| Demand in Bavaria | Bavarian statistics office, report B III 1 "Studierende an den Hochschulen in Bayern", winter semesters 2019/20–2024/25 (public Excel files) | regional check of first-years per subject (not scored) |
 | EMI staff | public staff page of EMI (subject area of each professor, December 2026) | can EMI teach it? (counts only, no names) |
 
 **Rules for collecting data.** We checked each website's robots.txt, named our scripts honestly as a
@@ -36,6 +37,17 @@ student project and waited between downloads. Two sources were left out because 
 automated access: the Bavarian statistics database (statistikdaten.bayern.de) and the accreditation
 database. Hochschulkompass was also blocked. From the internal timetables we read only the module lists,
 never the pages with lecturer names.
+
+**Second try on 18.12.2026.** We checked all sources we could not use again:
+
+| Source | Result on 18.12.2026 |
+|---|---|
+| DAAD programme finder, Wissenschaft weltoffen, Hochschulkompass | all three were down for maintenance (HTTP 503) |
+| Bavarian statistics database | robots.txt still forbids `/genesis/online/`, so not used |
+| Accreditation database (antrag.akkreditierungsrat.de) | robots.txt forbids everything except some pages for visitors, among them the list of accredited programmes. That page only loads its data from `/api/`, which is not allowed for scripts, so we did not script it. A search by hand in the browser did not help either: the filter by state did not change the result, the list does not show the university, and old accreditations appear as extra rows. So the database cannot be used to count programmes per state |
+
+Our competition counts therefore stay based on the two study directories and the 13 university pages
+checked by hand.
 
 ## 3. Scoring
 
@@ -85,6 +97,21 @@ than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotic
   ![German first-years per subject](../figures/fig1_demand_german_index.png)
 
   ![Informatik first-years by origin](../figures/fig2_informatik_origin.png)
+
+- **Regional check: Bavaria** (`src/bavaria_reports.py`, `bavaria_first_years.csv`). The public reports of
+  the Bavarian statistics office list first-year students (1st university semester) for the ~90 largest
+  subjects. Informatik and Medizinische Informatik are among them; Mechatronik, the energy subjects and
+  Statistik are not.
+
+  | Subject (stands for) | Bavaria WS 2019/20 → 2024/25 | German first-years: Bavaria / Germany | International first-years: Bavaria / Germany |
+  |---|---|---|---|
+  | Informatik (Cybersecurity, Games) | 3,053 → 4,110 (+35 %) | **+12 %** / −1 % | +79 % / +68 % |
+  | Medizinische Informatik | 211 → 238 (+13 %) | −46 % / −34 % | +75 % / +29 % |
+
+  In Bavaria, German first-years in Informatik grew by 12 % while they stayed flat in Germany as a whole, so
+  the regional demand for the Informatik family is stronger than our national numbers show. Medizinische
+  Informatik loses German first-years in Bavaria even faster than in Germany. Not used in the score, because
+  the report has no numbers for Robotics, Energieinformatik and Data Science.
 
 - **Places:** among the candidate programmes we checked, only Cybersecurity, Informatik and KI / Data Science
   have an NC anywhere; Robotics, Games and Medizininformatik have none. TH Ingolstadt limits
