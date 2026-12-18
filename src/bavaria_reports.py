@@ -59,6 +59,9 @@ def read_year(year):
             raise SystemExit(f"{path.name}: unexpected row for {name}: {values}")
         rows.append({"ws_year": year, "subject": name,
                      **{f"first_years_{k}": int(values[i]) for k, i in COLS.items()}})
+        r = rows[-1]
+        if r["first_years_german"] + r["first_years_international"] != r["first_years_all"]:
+            raise SystemExit(f"{path.name}: German + international is not the total for {name}: {r}")
     found = {r["subject"] for r in rows}
     if found != set(SUBJECTS):
         raise SystemExit(f"{path.name}: subjects not found: {set(SUBJECTS) - found}")

@@ -8,8 +8,8 @@ support what AI chatbots recommend?
 
 **Status (10.12.2026):** data analysis and semester plan finished. Open: the report.
 
-**Answer:** Cybersecurity (65.8 points of 100), ahead of Games (56.7) and Robotics (55.8). It is first in 12
-of 18 tests and never lower than 3rd, so our data confirms the AI answers (9 of 9 put Cybersecurity first).
+**Answer:** Cybersecurity (65.8 points of 100), ahead of Games (56.7) and Robotics (55.8). It is first in 14
+of 21 tests and never lower than 3rd, so our data confirms the AI answers (9 of 9 put Cybersecurity first).
 Its strengths: a strong job market, Cybersecurity programmes attract about as many students as Informatik at
 the same university, no public programme in the Oberpfalz, and EMI can reuse about 64 % of the modules
 (the task allows 40–80 %). Its weak points: student numbers are not growing, and EMI would have to build

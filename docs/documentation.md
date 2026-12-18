@@ -65,7 +65,7 @@ Missing values are left out, not guessed.
 
 ## 4. Results
 
-**Cybersecurity is the best candidate.** It is first with equal weights and in 12 of 18 tests, and never lower
+**Cybersecurity is the best candidate.** It is first with equal weights and in 14 of 21 tests, and never lower
 than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotics is slightly above).
 
 | Rank | Candidate | Demand | Jobs | Competition | Total | Module reuse |
@@ -232,11 +232,16 @@ than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotic
 | No borrowed trend for Games and Cybersecurity | Robotics | 2 | 5 | 1 |
 | Jobs: best of several search words | Cybersecurity | 1 | 2 | 4 |
 | Jobs: Games only developer ads | Cybersecurity | 1 | 4 | 2 |
+| Demand: Bavarian trend where known (new 18.12.) | Cybersecurity | 1 | 2 | 3 |
+| Demand: international first-years (new 18.12.) | Cybersecurity | 1 | 2 | 4 |
+| Competition: programmes in all of Germany (new 18.12.) | Robotics | 2 | 5 | 1 |
 | With Informatik in the ranking | Informatik | 2 | 3 | 4 |
 
-**Solid:** Cybersecurity is first in 12 of 18 tests and never lower than 3rd. Medizininformatik and
+**Solid:** Cybersecurity is first in 14 of 21 tests and never lower than 3rd. Medizininformatik and
 Energieinformatik are never first. **Less solid:** Robotics wins when demand is left out or measured
-differently, and Games wins when competition counts more. Tests: `scores_sensitivity.csv`, `robustness.csv`.
+differently, and when competition is counted across Germany (Cybersecurity 46 Bachelor programmes, Robotics 21);
+Games wins when competition counts more. The three tests added on 18.12. use the new data: the Bavarian
+reports and international first-years keep Cybersecurity first. Tests: `scores_sensitivity.csv`, `robustness.csv`.
 
 ### What the programme could look like
 
@@ -277,7 +282,7 @@ Bachelorseminar and Bachelorarbeit in semester 7, 15 ECTS of electives.
 
 | AI answer | Our data |
 |---|---|
-| Cybersecurity first in 9 of 9 runs | Confirmed: 1st of 6, and first in 12 of 18 tests |
+| Cybersecurity first in 9 of 9 runs | Confirmed: 1st of 6, and first in 14 of 21 tests |
 | High demand, argued mostly from the job market | Partly right: the job market is strong, and real programmes attract about as many students as Informatik. But demand is not growing: single programmes and the Informatik family are shrinking slowly |
 | 30–80 first-years for Cybersecurity at OTH, without a source | Similar programmes have 30–50 (Kiel, Mainz, Ingolstadt, Deggendorf, Saarbrücken). 80 looks too high for a new programme; only big locations reach well over 100 |
 | EMI can reuse its modules for Cybersecurity | Right: about 64 % can be reused, within the allowed 40–80 %. Most security modules would be new; 2 EMI professors work in the field |
