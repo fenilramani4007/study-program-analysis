@@ -12,6 +12,8 @@ jobs: Games only developer ads (0),1,2,4,3,,6,5
 demand: Bavarian trend where known,1,3,2,4,,6,5
 demand: international first-years,1,4,2,3,,6,5
 competition: programmes in all of Germany,2,1,5,3,,6,4
+competition: within 100 km of Amberg,2,1,3,4,,6,5
+"competition: near, Bavaria and Germany together",2,1,3,4,,6,5
 with Informatik in the ranking,2,4,3,5,1,7,6
 old method: points for module reuse,3,1,2,4,,6,5
 "old method, with Informatik",4,2,3,5,1,7,6

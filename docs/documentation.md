@@ -60,12 +60,17 @@ checked by hand.
 On each criterion the best candidate gets 100 points and the worst 0; the others are spaced by rank.
 Missing values are left out, not guessed.
 
+**Why equal weights?** None of our sources says how much more one criterion should count than another, and any
+other split would be our own opinion. So we start with equal weights and then double each criterion or leave it
+out to see what changes (section 4). Cybersecurity stays first when demand or jobs count double; it falls to 2nd
+when competition counts double.
+
 **Module reuse is a check, not a score.** We measure which share of a similar programme EMI already teaches
 (partly covered modules count half). It should be about 40–80 %; up to 5 points outside counts as borderline.
 
 ## 4. Results
 
-**Cybersecurity is the best candidate.** It is first with equal weights and in 14 of 21 tests, and never lower
+**Cybersecurity is the best candidate.** It is first with equal weights and in 14 of 23 tests, and never lower
 than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotics is slightly above).
 
 | Rank | Candidate | Demand | Jobs | Competition | Total | Module reuse |
@@ -159,6 +164,28 @@ than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotic
 
   ![Competition in Bavaria](../figures/fig4_competition_bavaria.png)
 
+- **Competition on three levels** (`src/competition_levels.py`, `competition_levels.csv`). The score counts
+  Bavaria. Here we also look close to home (straight line from Amberg) and at all of Germany:
+
+  | Field | Within 100 km | Bavaria (score) | Germany (with private) | Nearest |
+  |---|---|---|---|---|
+  | Cybersecurity | 3 | 5 | 46 | 65 km (Erlangen) |
+  | Games | 0 | 3 | 48 | 143 km |
+  | Robotics | 1 | 5 | 21 | 81 km (Ingolstadt) |
+  | Data Science | 7 | 16 | 85 | 50 km (Regensburg) |
+  | Medizininformatik | 2 | 4 | 29 | 50 km (Regensburg) |
+  | Energieinformatik | 0 | 0 | 4 | – |
+
+  **This is the weakest point of our result.** If we count only programmes within 100 km, or combine all three
+  levels, Robotics is first (65.8) and Cybersecurity second (62.5). The radius matters: within 60 km
+  Cybersecurity is clearly first (79.2 against 69.2), within 80 km Robotics leads (72.5 against 65.8), within
+  120 and 150 km both have 62.5. With 1 to 3 programmes per field, a single programme can change the order.
+
+  We still recommend Cybersecurity. The goal is to attract students, and Robotics is weak there: German
+  first-years in Mechatronik fell by 26 % in five years, against 1 % in Informatik. If demand counts double,
+  Cybersecurity is first again even with the 100 km count (68.8 against 58.8). Robotics also reuses 83 % of
+  EMI's modules, slightly above the allowed range. It is our second choice.
+
 - **Module reuse:** all six candidates are within or close to the allowed range. For Cybersecurity it is about
   64 %: the basics are there, but EMI's Bachelor programmes have one broad module on information security and
   two on cryptography, while Ingolstadt's programme has about seven separate security modules. These would be
@@ -235,13 +262,15 @@ than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotic
 | Demand: Bavarian trend where known (new 18.12.) | Cybersecurity | 1 | 2 | 3 |
 | Demand: international first-years (new 18.12.) | Cybersecurity | 1 | 2 | 4 |
 | Competition: programmes in all of Germany (new 18.12.) | Robotics | 2 | 5 | 1 |
+| Competition: within 100 km of Amberg (new 18.12.) | Robotics | 2 | 3 | 1 |
+| Competition: near, Bavaria and Germany together (new 18.12.) | Robotics | 2 | 3 | 1 |
 | With Informatik in the ranking | Informatik | 2 | 3 | 4 |
 
-**Solid:** Cybersecurity is first in 14 of 21 tests and never lower than 3rd. Medizininformatik and
+**Solid:** Cybersecurity is first in 14 of 23 tests and never lower than 3rd. Medizininformatik and
 Energieinformatik are never first. **Less solid:** Robotics wins when demand is left out or measured
-differently, and when competition is counted across Germany (Cybersecurity 46 Bachelor programmes, Robotics 21);
-Games wins when competition counts more. The three tests added on 18.12. use the new data: the Bavarian
-reports and international first-years keep Cybersecurity first. Tests: `scores_sensitivity.csv`, `robustness.csv`.
+differently, and when competition is counted close to Amberg or across Germany instead of in Bavaria;
+Games wins when competition counts more. Of the five tests added on 18.12., the two on demand (Bavarian reports,
+international first-years) keep Cybersecurity first; the three on competition put Robotics first. Tests: `scores_sensitivity.csv`, `robustness.csv`.
 
 ### What the programme could look like
 
@@ -282,7 +311,7 @@ Bachelorseminar and Bachelorarbeit in semester 7, 15 ECTS of electives.
 
 | AI answer | Our data |
 |---|---|
-| Cybersecurity first in 9 of 9 runs | Confirmed: 1st of 6, and first in 14 of 21 tests |
+| Cybersecurity first in 9 of 9 runs | Confirmed: 1st of 6, and first in 14 of 23 tests |
 | High demand, argued mostly from the job market | Partly right: the job market is strong, and real programmes attract about as many students as Informatik. But demand is not growing: single programmes and the Informatik family are shrinking slowly |
 | 30–80 first-years for Cybersecurity at OTH, without a source | Similar programmes have 30–50 (Kiel, Mainz, Ingolstadt, Deggendorf, Saarbrücken). 80 looks too high for a new programme; only big locations reach well over 100 |
 | EMI can reuse its modules for Cybersecurity | Right: about 64 % can be reused, within the allowed 40–80 %. Most security modules would be new; 2 EMI professors work in the field |
