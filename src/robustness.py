@@ -61,6 +61,13 @@ def variants(raw):
         **{TREND: wiki["share_change_pct"].reindex(raw.index)})
     yield "demand: Wikipedia interest level 2024 (German)", raw.assign(
         **{TREND: wiki["per_million_2024"].reindex(raw.index)})
+    # Added 30.12.2026: the DAAD programme database (daad_programmes.py), same name rule, public, on campus
+    daad = pd.read_csv(DATA / "daad_competition_counts.csv", index_col=0).reindex(raw.index)
+    yield "competition: DAAD, Bavaria", raw.assign(**{COMP: daad["bavaria"]})
+    yield "competition: DAAD, universities in Bavaria", raw.assign(**{COMP: daad["universities_bavaria"]})
+    yield "competition: DAAD, within 100 km of Amberg", raw.assign(**{COMP: daad["near_100km"]})
+    yield "competition: DAAD, all of Germany (public)", raw.assign(**{COMP: daad["germany"]})
+    yield "demand: NC share of all DAAD programmes in Germany", raw.assign(**{NC: daad["nc_share_germany_pct"]})
 
 
 def bavarian_trend(national):
