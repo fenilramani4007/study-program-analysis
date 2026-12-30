@@ -30,6 +30,7 @@ and a general one would not be really new.
 | Student numbers per programme | statistics of Universität des Saarlandes (2021–2025), Ruhr-Universität Bochum, TU Dortmund (2024–2025) | trend and size compared with Informatik (evidence, not scored) |
 | Programmes in Germany | studis-online.de today and in older copies on archive.org | how many Bachelor programmes exist, then and now |
 | Demand in Bavaria | Bavarian statistics office, report B III 1 "Studierende an den Hochschulen in Bayern", winter semesters 2019/20–2024/25 (public Excel files) | regional check of first-years per subject (not scored) |
+| Public interest per field | Wikipedia page views (official Wikimedia Pageviews API), German and English articles, monthly 2016–2025 | demand signal that is not borrowed from Informatik (robustness test, not scored) |
 | EMI staff | public staff page of EMI (subject area of each professor, December 2026) | can EMI teach it? (counts only, no names) |
 
 **Rules for collecting data.** We checked each website's robots.txt, named our scripts honestly as a
@@ -70,8 +71,8 @@ when competition counts double.
 
 ## 4. Results
 
-**Cybersecurity is the best candidate.** It is first with equal weights and in 14 of 23 tests, and never lower
-than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotics is slightly above).
+**Cybersecurity is the best candidate.** It is first with equal weights and in 15 of 25 tests, and never lower
+than 4th. All six candidates can reuse about 40–80 % of EMI's modules (Robotics is slightly above).
 
 | Rank | Candidate | Demand | Jobs | Competition | Total | Module reuse |
 |---|---|---|---|---|---|---|
@@ -117,6 +118,30 @@ than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotic
   the regional demand for the Informatik family is stronger than our national numbers show. Medizinische
   Informatik loses German first-years in Bavaria even faster than in Germany. Not used in the score, because
   the report has no numbers for Robotics, Energieinformatik and Data Science.
+
+- **Public interest: Wikipedia page views** (`src/wikipedia_interest.py`, `wikipedia_interest.csv`, new
+  29.12.2026). Destatis has no subject for Cybersecurity or Games, so we looked for a signal that exists for
+  every field on its own. We added the views of all common article names of a field (e.g.
+  Informationssicherheit, IT-Sicherheit, Cybersicherheit), because a visit is counted under the name the
+  reader opened. Wikipedia as a whole gets fewer views every year (German −15 % from 2019 to 2024), so we
+  compare each field's **share** of all views.
+
+  | Field (German Wikipedia) | Views per million, 2019 → 2024 | Change of share |
+  |---|---|---|
+  | Informatik (comparison) | 14.3 → 8.8 | −39 % |
+  | Cybersecurity | 10.9 → 5.6 | −49 % |
+  | Data Science | 6.1 → 3.0 | −52 % |
+  | Robotics | 4.6 → 2.4 | −49 % |
+  | Games | 2.7 → 1.9 | −31 % |
+  | Medizininformatik | 1.3 → 0.6 | −55 % |
+  | Energieinformatik | 0.1 → 0.1 | −46 % (very few views) |
+
+  All fields lose share, also in English Wikipedia; Data Science drops most after 2022, probably because
+  people ask AI chatbots instead. So the **trend** mostly shows how people look things up, not how
+  interested they are, and it does **not** show a special rise for Cybersecurity (Games loses least). The
+  **level** is clearer: among the six candidates Cybersecurity has by far the most readers, in German and in
+  English. Both are robustness tests below, not part of the score, because page views measure the whole
+  public, not only school leavers.
 
 - **Places:** among the candidate programmes we checked, only Cybersecurity, Informatik and KI / Data Science
   have an NC anywhere; Robotics, Games and Medizininformatik have none. TH Ingolstadt limits
@@ -264,13 +289,16 @@ than 3rd. All six candidates can reuse about 40–80 % of EMI's modules (Robotic
 | Competition: programmes in all of Germany (new 18.12.) | Robotics | 2 | 5 | 1 |
 | Competition: within 100 km of Amberg (new 18.12.) | Robotics | 2 | 3 | 1 |
 | Competition: near, Bavaria and Germany together (new 18.12.) | Robotics | 2 | 3 | 1 |
+| Demand: Wikipedia interest trend, German (new 29.12.) | Games | 4 | 1 | 3 |
+| Demand: Wikipedia interest level 2024, German (new 29.12.) | Cybersecurity | 1 | 3 | 2 |
 | With Informatik in the ranking | Informatik | 2 | 3 | 4 |
 
-**Solid:** Cybersecurity is first in 14 of 23 tests and never lower than 3rd. Medizininformatik and
+**Solid:** Cybersecurity is first in 15 of 25 tests and never lower than 4th. Medizininformatik and
 Energieinformatik are never first. **Less solid:** Robotics wins when demand is left out or measured
 differently, and when competition is counted close to Amberg or across Germany instead of in Bavaria;
 Games wins when competition counts more. Of the five tests added on 18.12., the two on demand (Bavarian reports,
-international first-years) keep Cybersecurity first; the three on competition put Robotics first. Tests: `scores_sensitivity.csv`, `robustness.csv`.
+international first-years) keep Cybersecurity first; the three on competition put Robotics first. Of the two Wikipedia tests (29.12.), the interest level keeps
+Cybersecurity first; the interest trend puts Games first and Cybersecurity 4th, its worst place in all tests. Tests: `scores_sensitivity.csv`, `robustness.csv`.
 
 ### What the programme could look like
 
@@ -311,7 +339,7 @@ Bachelorseminar and Bachelorarbeit in semester 7, 15 ECTS of electives.
 
 | AI answer | Our data |
 |---|---|
-| Cybersecurity first in 9 of 9 runs | Confirmed: 1st of 6, and first in 14 of 23 tests |
+| Cybersecurity first in 9 of 9 runs | Confirmed: 1st of 6, and first in 15 of 25 tests |
 | High demand, argued mostly from the job market | Partly right: the job market is strong, and real programmes attract about as many students as Informatik. But demand is not growing: single programmes and the Informatik family are shrinking slowly |
 | 30–80 first-years for Cybersecurity at OTH, without a source | Similar programmes have 30–50 (Kiel, Mainz, Ingolstadt, Deggendorf, Saarbrücken). 80 looks too high for a new programme; only big locations reach well over 100 |
 | EMI can reuse its modules for Cybersecurity | Right: about 64 % can be reused, within the allowed 40–80 %. Most security modules would be new; 2 EMI professors work in the field |
@@ -324,7 +352,7 @@ The verdict for each AI claim is in `baseline/summary.md`.
 
 | Limitation | Effect | What we did |
 |---|---|---|
-| The national statistics have no subject for Cybersecurity, Games or Data Science | Their demand is measured through related subjects. Cybersecurity simply gets the trend of Informatik | Marked each proxy as direct, partial or weak; added NC data as a second signal |
+| The national statistics have no subject for Cybersecurity, Games or Data Science | Their demand is measured through related subjects. Cybersecurity simply gets the trend of Informatik | Marked each proxy as direct, partial or weak; added NC data as a second signal; Wikipedia page views as a third, not borrowed signal (Cybersecurity: most readers, but falling share like all fields) |
 | Destatis counts everyone in their first semester at a German university, including Master students from abroad | Part of the international growth in Informatik may be Master students, not Bachelor students | Used German students for the demand score |
 | OTH has many international students (2,433 of 4,667, WS 2026/27) | A score based on German students may miss part of OTH's market | Tested with all students: Cybersecurity stays first |
 | Only winter semesters | Absolute numbers are 15–20 % too low | Used trends, not totals |

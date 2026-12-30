@@ -8,8 +8,8 @@ support what AI chatbots recommend?
 
 **Status (10.12.2026):** data analysis and semester plan finished. Open: the report.
 
-**Answer:** Cybersecurity (65.8 points of 100), ahead of Games (56.7) and Robotics (55.8). It is first in 14
-of 23 tests and never lower than 3rd, so our data supports the AI answers (9 of 9 put Cybersecurity first).
+**Answer:** Cybersecurity (65.8 points of 100), ahead of Games (56.7) and Robotics (55.8). It is first in 15
+of 25 tests and never lower than 4th, so our data supports the AI answers (9 of 9 put Cybersecurity first).
 The main weak spot: Robotics comes first when competition is counted within 100 km of Amberg or across Germany.
 Its strengths: a strong job market, Cybersecurity programmes attract about as many students as Informatik at
 the same university, no public programme in the Oberpfalz, and EMI can reuse about 64 % of the modules
@@ -41,6 +41,7 @@ To rebuild the data, run the scripts in this order:
 | 2 Modules | `module_inventory.py`, `benchmark_download.py`, `benchmark_modules.py`, `module_reuse.py`, `module_fit.py` | EMI timetable PDFs in `data/raw/` (internal, not in this repo) |
 | 3 Demand | `genesis_download.py`, `genesis_clean.py`, `demand_analysis.py`, `admission_caps.py` | free Destatis GENESIS token in `.env` (`GENESIS_TOKEN=...`) |
 | 3 Demand in Bavaria (check) | `bavaria_reports.py` | 6 public Excel reports of the Bavarian statistics office in `data/raw/bavaria_reports/` (download links in the script) |
+| 3 Public interest (check) | `wikipedia_interest.py` | – (downloads from the Wikimedia Pageviews API, saved in `data/raw/wikipedia/`) |
 | 4 Competition | `competition_analysis.py`, `competition_public.py`, `competition_levels.py` | – |
 | 5 Job market | `job_market.py` | – |
 | 6 Scores, 8 Plan, 7 Charts | `scoring.py`, `robustness.py`, `semester_plan.py`, `charts.py` | results of the steps above |
