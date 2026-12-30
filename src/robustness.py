@@ -55,6 +55,19 @@ def variants(raw):
     yield "competition: within 100 km of Amberg", raw.assign(**{COMP: levels["near_100km"].reindex(raw.index)})
     three = levels[["near_100km", "bavaria", "germany_all_providers"]].rank().mean(axis=1)
     yield "competition: near, Bavaria and Germany together", raw.assign(**{COMP: three.reindex(raw.index)})
+    # Added 29.12.2026: Wikipedia page views (wikipedia_interest.py), a demand signal that is NOT borrowed
+    wiki = pd.read_csv(DATA / "wikipedia_interest.csv").query("lang == 'de'").set_index("candidate")
+    yield "demand: Wikipedia interest trend (German)", raw.assign(
+        **{TREND: wiki["share_change_pct"].reindex(raw.index)})
+    yield "demand: Wikipedia interest level 2024 (German)", raw.assign(
+        **{TREND: wiki["per_million_2024"].reindex(raw.index)})
+    # Added 30.12.2026: the DAAD programme database (daad_programmes.py), same name rule, public, on campus
+    daad = pd.read_csv(DATA / "daad_competition_counts.csv", index_col=0).reindex(raw.index)
+    yield "competition: DAAD, Bavaria", raw.assign(**{COMP: daad["bavaria"]})
+    yield "competition: DAAD, universities in Bavaria", raw.assign(**{COMP: daad["universities_bavaria"]})
+    yield "competition: DAAD, within 100 km of Amberg", raw.assign(**{COMP: daad["near_100km"]})
+    yield "competition: DAAD, all of Germany (public)", raw.assign(**{COMP: daad["germany"]})
+    yield "demand: NC share of all DAAD programmes in Germany", raw.assign(**{NC: daad["nc_share_germany_pct"]})
 
 
 def bavarian_trend(national):

@@ -1,0 +1,175 @@
+field,university,programme,city,state,km,status,distance,duplicate,counted,admission_mode,nc,english_taught,id
+Cybersecurity,Albstadt-Sigmaringen University - University of Engineering and Economics,IT Security,Albstadt,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g1870960
+Cybersecurity,Baden-Wuerttemberg Cooperative State University,Computer Science - Cyber Security,"Stuttgart, Karlsruhe, Mannheim",Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2752118
+Cybersecurity,Esslingen University of Applied Sciences,IT Security,Esslingen,Baden-Württemberg,,public,False,False,True,Local admission restriction,True,False,g2755916
+Cybersecurity,"Furtwangen University - computer science, technology, economics, media, health",IT security and Cyber Security,Furtwangen,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2758501
+Cybersecurity,Mannheim Technical University of Applied Sciences,Cyber Security,Mannheim,Baden-Württemberg,,public,False,False,True,Local admission restriction,True,False,g2681284
+Cybersecurity,University of Applied Sciences Offenburg,Corporate and IT Security,Offenburg,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g827020
+Cybersecurity,University of Stuttgart,Engineering Cybernetics,Stuttgart,Baden-Württemberg,,public,False,False,True,Local admission restriction,True,False,g154590
+Cybersecurity,Ansbach University of Applied Sciences,Data Protection and IT Security,Ansbach,Bavaria,95.0,public,False,False,True,Without admission restriction,False,False,g2752127
+Cybersecurity,Munich University of Digital Technologies & Applied Sciences,B.Eng. Cyber Security,München,Bavaria,146.0,private,False,False,False,Without admission restriction,False,True,g2764356
+Cybersecurity,Technical University of Applied Sciences Würzburg-Schweinfurt,Information Security,Würzburg,Bavaria,143.0,public,False,False,True,Without admission restriction,False,False,g2755919
+Cybersecurity,Technische Hochschule Deggendorf,Cyber Security,Deggendorf,Bavaria,104.0,public,False,False,True,Without admission restriction,False,False,g2752344
+Cybersecurity,Technische Hochschule Ingolstadt,Cyber-Security,Ingolstadt,Bavaria,81.0,public,False,False,True,Local admission restriction,True,False,g2753446
+Cybersecurity,University of Applied Sciences Neu-Ulm,Applied Cyber Security,Neu-Ulm,Bavaria,179.0,public,False,False,True,Without admission restriction,False,False,g2765671
+Cybersecurity,University of Erlangen-Nuremberg,Computer Science and IT Security,Erlangen,Bavaria,65.0,public,True,False,False,Without admission restriction,False,False,g2034867
+Cybersecurity,Berlin School of Applied Sciences (HTW),Cyber Security and Business,Berlin,Berlin,,public,False,False,True,Local admission restriction,True,True,g2759102
+Cybersecurity,Berlin University of Applied Sciences,IT Security Online,Berlin,Berlin,,public,True,False,False,Local admission restriction,True,False,g2753055
+Cybersecurity,Media Design University for Design and Computer Science,Information Technology - Network Engineering & Cyber Security (B.Sc.),Berlin,Berlin,,private,False,False,False,Selection procedure / qualifying examination,False,True,g2759944
+Cybersecurity,Technische Hochschule Brandenburg,IT Security (Online degree programme),Brandenburg,Brandenburg,,public,True,False,False,Without admission restriction,False,False,g2752661
+Cybersecurity,Technical University of Applied Sciences of Central Hesse - THM,Organisational and IT Security,Friedberg,Hessen,,public,False,False,True,Without admission restriction,False,False,g2761741
+Cybersecurity,Wilhelm Büchner University of Applied Sciences,IT Security,Darmstadt,Hessen,,private,True,False,False,Without admission restriction,False,False,g2749286
+Cybersecurity,Leibniz FH School of Business,IT Security BSc,Hannover,Lower Saxony,,private,False,False,False,Without admission restriction,False,False,g2752251
+Cybersecurity,Ostfalia University of Applied Sciences (Braunschweig/Wolfenbüttel campuses),IT Security (Online degree programme),Wolfenbüttel,Lower Saxony,,public,True,False,False,Without admission restriction,False,False,g2753290
+Cybersecurity,University of Stralsund,IT Security and Mobile Systems,Stralsund,Mecklenburg-West Pomerania,,public,False,False,True,Without admission restriction,False,False,g584971
+Cybersecurity,Bonn-Rhine-Sieg University of Applied Sciences,Cyber Security & Privacy,Sankt Augustin,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g2752966
+Cybersecurity,Hochschule Niederrhein,Cyber Security Management full time,Mönchengladbach,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g2753255
+Cybersecurity,Hochschule Niederrhein,Cyber Security Management part-time,Mönchengladbach,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g2753254
+Cybersecurity,Ruhr University Bochum,IT Security / Information Engineering,Bochum,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g377586
+Cybersecurity,University of Applied Sciences of Economics and Management (FOM),Cyber Security,Essen,North Rhine-Westphalia,,private,False,False,False,Without admission restriction,False,False,g2755041
+Cybersecurity,University of Bonn,Cyber Security,Bonn,North Rhine-Westphalia,,public,False,False,True,Local admission restriction,True,False,g2752045
+Cybersecurity,Hochschule Mainz,Cyber Security Management,Mainz,Rhineland-Palatinate,,public,False,False,True,Local admission restriction,True,False,g2762059
+Cybersecurity,Saarland University,Cyber Security,Saarbrücken,Saarland,,public,False,False,True,Without admission restriction,False,False,g1891207
+Cybersecurity,Saarland University,Cybersecurity (English),Saarbrücken,Saarland,,public,False,False,True,Selection procedure / qualifying examination,False,True,g2753146
+Cybersecurity,Mittweida University of Applied Sciences,IT Forensics/Cybercrime,Mittweida,Saxony,,public,True,False,False,Without admission restriction,False,False,g2262060
+Cybersecurity,Mittweida University of Applied Sciences,IT Security,Mittweida,Saxony,,public,False,False,True,Without admission restriction,False,False,g2752158
+Cybersecurity,Kiel University of Applied Sciences,Cyber-Security,Kiel,Schleswig-Holstein,,public,False,False,True,Local admission restriction,True,False,g2765015
+Cybersecurity,Lübeck University,IT Security,Lübeck,Schleswig-Holstein,,public,False,False,True,Without admission restriction,False,False,g2338669
+Cybersecurity,Technische Hochschule Lübeck,IT Security,Lübeck,Schleswig-Holstein,,public,True,False,False,Without admission restriction,False,False,g2752424
+Cybersecurity,IU International University,Cyber Security,Erfurt,Thuringia,,private,True,False,False,Without admission restriction,False,False,g2752778
+Cybersecurity,Technische Universität Ilmenau,Engineering Cybernetics and Systems Theory,Ilmenau,Thuringia,,public,False,False,True,Without admission restriction,False,False,g852095
+Data Science,AKAD University of Applied Sciences in Stuttgart - state accredited,Data Science,Stuttgart,Baden-Württemberg,,private,True,False,False,Without admission restriction,False,False,g2751352
+Data Science,Baden-Wuerttemberg Cooperative State University,Business Informatics - Data Science,"Stuttgart, Ravensburg, Heilbronn",Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2749388
+Data Science,Baden-Wuerttemberg Cooperative State University,Data Science and Artificial Intelligence - Business Management,"Heidenheim, Lörrach, Karlsruhe, Mannheim, Mosbach, Ravensburg",Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2759603
+Data Science,Baden-Wuerttemberg Cooperative State University,Data Science and Artificial Intelligence - Smart Operations Management,Heilbronn,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2759604
+Data Science,Baden-Wuerttemberg Cooperative State University,Data Science and Artificial Intelligence – AI System Development,Stuttgart,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2765526
+Data Science,Baden-Wuerttemberg Cooperative State University,Data Science and Artificial Intelligence – Digital Design & Development,Stuttgart,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2765527
+Data Science,Baden-Wuerttemberg Cooperative State University,Data Science and Artificial Intelligence – Digital Production,"Stuttgart, Lörrach",Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2763458
+Data Science,"Furtwangen University - computer science, technology, economics, media, health",Business Informatics - Business Data Science,Furtwangen,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2756035
+Data Science,Karlsruhe Institute of Technology (KIT),Computational and Data Science,Karlsruhe,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2761834
+Data Science,Karlsruhe University of Applied Sciences,Data Science,Karlsruhe,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2752558
+Data Science,Mannheim Technical University of Applied Sciences,Biological Chemistry and Data Science,Mannheim,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g8922
+Data Science,Munich University of Technology,Management and Data Science,Heilbronn,Baden-Württemberg,,public,False,False,True,Selection procedure / qualifying examination,False,True,g2759450
+Data Science,Ulm University of Applied Sciences,Data Science in Medicine,Ulm,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g12416
+Data Science,University of Aalen - Engineering and Business,Artificial Intelligence and Data Science,Aalen,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2750536
+Data Science,University of Stuttgart,Artificial Intelligence and Data Science,Stuttgart,Baden-Württemberg,,public,False,False,True,Local admission restriction,True,False,g2353189
+Data Science,Aschaffenburg University of Applied Sciences,Medical Engineering and Data Science,Aschaffenburg,Bavaria,204.0,public,False,False,True,Without admission restriction,False,False,g2751832
+Data Science,Augsburg University of Applied Sciences,Data Science,Augsburg,Bavaria,138.0,public,False,False,True,Without admission restriction,False,False,g2753703
+Data Science,Bamberg University,Artificial intelligence and Data Science,Bamberg,Bavaria,86.0,public,False,False,True,Without admission restriction,False,False,g2760343
+Data Science,Catholic University in Eichstätt - Ingolstadt,Data Science,Ingolstadt,Bavaria,81.0,public,False,False,True,Without admission restriction,False,True,g2753482
+Data Science,Georg Simon Ohm University of Applied Sciences Nuremberg,Social Data Science & Communication,Nürnberg,Bavaria,56.0,public,False,False,True,Without admission restriction,False,False,g2758807
+Data Science,Ludwig Maximilians University Munich,Statistics and Data Science,München,Bavaria,146.0,public,False,False,True,Without admission restriction,False,False,g11459
+Data Science,Munich University of Applied Sciences,Engineering Physics and Data Science,München,Bavaria,146.0,public,False,False,True,Local admission restriction,True,True,g2758571
+Data Science,Munich University of Applied Sciences,Data Science & Scientific Computing,München,Bavaria,146.0,public,False,False,True,Local admission restriction,True,False,g2752449
+Data Science,Ostbayerische Technische Hochschule Regensburg,Artificial intelligence and Data Science,Regensburg,Bavaria,50.0,public,False,False,True,Local admission restriction,True,False,g2752395
+Data Science,Technische Hochschule Ingolstadt,Data Science in Technology and Business,Ingolstadt,Bavaria,81.0,public,False,False,True,Without admission restriction,False,False,g2753436
+Data Science,University of Augsburg,Data Science,Augsburg,Bavaria,138.0,public,False,False,True,Without admission restriction,False,False,g2754000
+Data Science,University of Bayreuth,"Data, Science and AI",Bayreuth,Bavaria,60.0,public,False,False,True,Without admission restriction,False,True,g2762613
+Data Science,University of Erlangen-Nuremberg,Data Science,Erlangen,Bavaria,65.0,public,False,False,True,Without admission restriction,False,False,g2752444
+Data Science,University of Regensburg,Data Science,Regensburg,Bavaria,50.0,public,False,False,True,Without admission restriction,False,False,g2757134
+Data Science,University of Würzburg,Artificial intelligence and Data Science,Würzburg,Bavaria,143.0,public,False,False,True,Without admission restriction,False,False,g2753897
+Data Science,University of Würzburg,Digital Business & Data Science,Würzburg,Bavaria,143.0,public,False,False,True,Without admission restriction,False,False,g2758229
+Data Science,University of Würzburg,Mathematical Data Science,Würzburg,Bavaria,143.0,public,False,False,True,Without admission restriction,False,False,g591317
+Data Science,Berlin International University of Applied Sciences,Data Science & Business,Berlin,Berlin,,private,False,False,False,Selection procedure / qualifying examination,False,True,g2723659
+Data Science,Digital Business University of Applied Sciences,Data Science & Management,Berlin,Berlin,,private,False,False,False,Without admission restriction,False,False,g2752447
+Data Science,Gisma University of Applied Sciences,"Data Science, AI and Digital Business",Berlin,Berlin,,private,False,False,False,Without admission restriction,False,True,g2752941
+Data Science,University of Europe for Applied Sciences,Business Information Systems & Data Science (degree programme with vocational and academic elements),"Berlin, Hamburg",Berlin,,private,False,False,False,Without admission restriction,False,False,g2753608
+Data Science,XU Exponential University of Applied Sciences,Data Science & AI,Potsdam,Brandenburg,,private,False,False,False,Without admission restriction,False,True,g2752002
+Data Science,Constructor University,Physics and Data Science,Bremen,Bremen,,private,False,False,False,Selection procedure / qualifying examination,False,True,g2756937
+Data Science,"Hamburg Correspondence College
+non-profit GmbH",Data Science,Hamburg,Hamburg,,private,True,False,False,Without admission restriction,False,False,g2758306
+Data Science,Technical University of Hamburg,Data Science,Hamburg,Hamburg,,public,False,False,True,Without admission restriction,False,False,g2752532
+Data Science,University of Europe for Applied Sciences,Digital Business & Data Science (English),"Hamburg, Potsdam",Hamburg,,private,False,False,False,Without admission restriction,False,True,g2566773
+Data Science,Technical University of Applied Sciences of Central Hesse - THM,Applied Data Science,Gießen,Hessen,,public,False,False,True,Without admission restriction,False,False,g2764748
+Data Science,Technical University of Applied Sciences of Central Hesse - THM,"Mathematics for Sustainability, Business and Data Science",Friedberg,Hessen,,public,False,False,True,Without admission restriction,False,False,g353834
+Data Science,University of Applied Sciences Darmstadt,Data Science and Artificial Intelligence,Darmstadt,Hessen,,public,False,False,True,Without admission restriction,False,False,g2765635
+Data Science,University of Giessen,Data Science,Gießen,Hessen,,public,False,False,True,Without admission restriction,False,False,g2752743
+Data Science,University of Marburg,Data Science,Marburg,Hessen,,public,False,False,True,Without admission restriction,False,False,g2272517
+Data Science,Jade University of Applied Sciences Wilhelmshaven/Oldenburg/Elsfleth,Applied Data Science,Oldenburg,Lower Saxony,,public,False,False,True,Without admission restriction,False,False,g2758331
+Data Science,University of Applied Sciences and Arts in Hannover,Applied Mathematics and Data Science,Hannover,Lower Saxony,,public,False,False,True,Without admission restriction,False,False,g2047381
+Data Science,University of Göttingen,Applied Data Science,Göttingen,Lower Saxony,,public,False,False,True,Without admission restriction,False,False,g2701894
+Data Science,University of Göttingen,Mathematical Data Science,Göttingen,Lower Saxony,,public,False,False,True,Without admission restriction,False,False,g2701896
+Data Science,Hochschule Düsseldorf,"Data Science, AI and Intelligent Systems",Düsseldorf,North Rhine-Westphalia,,public,False,False,True,Local admission restriction,True,False,g2753284
+Data Science,International School of Management,Applied Data Science & Business Analytics,"Dortmund, Frankfurt am Main, München, Hamburg",North Rhine-Westphalia,,private,False,False,False,Selection procedure / qualifying examination,False,True,g2754850
+Data Science,TU Dortmund University,Data Science,Dortmund,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g12513
+Data Science,University of Europe for Applied Sciences,Digital Business & Data Science,Iserlohn,North Rhine-Westphalia,,private,False,False,False,Without admission restriction,False,False,g2753653
+Data Science,"Westfälische Hochschule, University of Applied Sciences Gelsenkirchen, Bocholt, Recklinghausen",Data Science and Artificial Intelligence,Bocholt,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g2753367
+Data Science,"Westfälische Hochschule, University of Applied Sciences Gelsenkirchen, Bocholt, Recklinghausen","Data Science and Artificial Intelligence (training-integrated, practice-integrated and career-integrated)",Bocholt,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g2753368
+Data Science,Trier University - Trier University of Applied Sciences,Artificial intelligence and Data Science,Trier,Rhineland-Palatinate,,public,False,False,True,Without admission restriction,False,False,g2759176
+Data Science,Saarland University,Data Science and Artificial Intelligence,Saarbrücken,Saarland,,public,False,False,True,Without admission restriction,False,False,g2752064
+Data Science,Chemnitz University of Technology,Foundations in Data Science,Chemnitz,Saxony,,public,False,False,True,Without admission restriction,False,True,g2761314
+Data Science,West Saxon University of Applied Sciences of Zwickau,Data Science,Zwickau,Saxony,,public,False,False,True,Without admission restriction,False,False,g2751394
+Data Science,Fachhochschule of Wedel,Data Science & Artificial Intelligence,Wedel,Schleswig-Holstein,,private,False,False,False,Without admission restriction,False,False,g2752531
+Data Science,Kiel University,Data Science,Kiel,Schleswig-Holstein,,public,False,False,True,Without admission restriction,False,False,g2765824
+Data Science,Technische Hochschule Lübeck,Business Informatics/Data Science,Lübeck,Schleswig-Holstein,,public,False,False,True,Without admission restriction,False,False,g2765512
+Data Science,Bauhaus-Universität Weimar,"Computer Science (""Media Informatics"" & ""Security and Data Science"")",Weimar,Thuringia,,public,False,False,True,Without admission restriction,False,False,g12964
+Data Science,IU International University,Data Science,Erfurt,Thuringia,,private,True,False,False,Without admission restriction,False,True,g2752215
+Data Science,Technische Universität Ilmenau,Data Science,Ilmenau,Thuringia,,public,False,False,True,Without admission restriction,False,False,g2761309
+Energieinformatik,Ruhr West University of Applied Sciences,Energy Informatics,Bottrop,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g1054743
+Energieinformatik,Ruhr West University of Applied Sciences,Energy Informatics,Bottrop,North Rhine-Westphalia,,public,False,True,False,Without admission restriction,False,False,g1365365
+Games,"Furtwangen University - computer science, technology, economics, media, health",Games & Immersive Media,Furtwangen,Baden-Württemberg,,public,False,False,True,Local admission restriction,True,False,g2756623
+Games,Macromedia University of Applied Sciences,Game Design and Development,"München, Köln, Stuttgart, Leipzig",Bavaria,146.0,private,True,False,False,Without admission restriction,False,False,g2752137
+Games,University of Applied Management,Game Design,"Ismaning, Berlin, Unna, Hamburg, Düsseldorf, Köln, Nürnberg, Hannover",Bavaria,56.0,private,True,False,False,Without admission restriction,False,False,g2760235
+Games,University of Applied Sciences Kempten,Computer Science Game Engineering,Kempten,Bavaria,221.0,public,False,False,True,Without admission restriction,False,False,g1600747
+Games,University of Applied Sciences Neu-Ulm,Game Production and Management,Neu-Ulm,Bavaria,179.0,public,False,False,True,Without admission restriction,False,False,g2752047
+Games,University of Würzburg,Games Engineering,Würzburg,Bavaria,143.0,public,False,False,True,Without admission restriction,False,False,g2297166
+Games,Berlin School of Applied Sciences (HTW),Game Design,Berlin,Berlin,,public,False,False,True,Selection procedure / qualifying examination,False,False,g557513
+Games,Media Design University for Design and Computer Science,Game Design (BSc),Berlin,Berlin,,private,False,False,False,Selection procedure / qualifying examination,False,False,g14136
+Games,University of Europe for Applied Sciences,Game Design (English),Berlin,Berlin,,private,False,False,False,Without admission restriction,False,True,g1870180
+Games,European Distance Learning University in Hamburg,Game Design and Production,Hamburg,Hamburg,,private,True,False,False,Without admission restriction,False,False,g2758558
+Games,Wilhelm Büchner University of Applied Sciences,Game Design,Darmstadt,Hessen,,private,True,False,False,Without admission restriction,False,False,g2754800
+Games,Wilhelm Büchner University of Applied Sciences,Game Development,Darmstadt,Hessen,,private,True,False,False,Without admission restriction,False,False,g2543122
+Games,Hochschule der bildenden Künste (HBK) Essen,Game Art and Design,Essen,North Rhine-Westphalia,,private,False,False,False,Selection procedure / qualifying examination,False,False,g2751391
+Games,Trier University - Trier University of Applied Sciences,Computer Science - Digital Media and Games,Trier,Rhineland-Palatinate,,public,False,False,True,Without admission restriction,False,False,g429751
+Games,IU International University,Game Design,Erfurt,Thuringia,,private,True,False,False,Without admission restriction,False,False,g2752734
+Medizininformatik,Baden-Wuerttemberg Cooperative State University,Computer Science - Medical Informatics,Karlsruhe,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g1197695
+Medizininformatik,Eberhard Karls University Tübingen,Medical Informatics,Tübingen,Baden-Württemberg,,public,False,False,True,Local admission restriction,True,False,g1339647
+Medizininformatik,HTWG Konstanz University of Applied Sciences,Health and Medical Informatics,Konstanz,Baden-Württemberg,,public,False,False,True,Local admission restriction,True,False,g1262568
+Medizininformatik,Heilbronn University,Medical Informatics,Heilbronn,Baden-Württemberg,,public,False,False,True,Local admission restriction,True,False,g6709
+Medizininformatik,Mannheim Technical University of Applied Sciences,Medical Informatics,Mannheim,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g351942
+Medizininformatik,Ulm University of Applied Sciences,Medical Informatics,Ulm,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g2762116
+Medizininformatik,Ostbayerische Technische Hochschule Regensburg,Medical Informatics,Regensburg,Bavaria,50.0,public,False,False,True,Without admission restriction,False,False,g479411
+Medizininformatik,Technische Hochschule Deggendorf,Health Informatics,Pfarrkirchen,Bavaria,137.0,public,False,False,True,Without admission restriction,False,True,g2491018
+Medizininformatik,Technische Hochschule Ingolstadt,Biological and Medical Informatics,Ingolstadt,Bavaria,81.0,public,False,False,True,Without admission restriction,False,False,g2752379
+Medizininformatik,University of Augsburg,Medical Informatics,Augsburg,Bavaria,138.0,public,False,False,True,Without admission restriction,False,False,g2696452
+Medizininformatik,Brandenburgische Technische Universität Cottbus-Senftenberg,Medical Informatics,Cottbus,Brandenburg,,public,False,False,True,Without admission restriction,False,False,g2315870
+Medizininformatik,European Distance Learning University in Hamburg,Medical Informatics,Hamburg,Hamburg,,private,True,False,False,Without admission restriction,False,False,g2765289
+Medizininformatik,Wilhelm Büchner University of Applied Sciences,Medical Informatics,Darmstadt,Hessen,,private,True,False,False,Without admission restriction,False,False,g2753412
+Medizininformatik,Dortmund University of Applied Sciences and Arts,Medical Informatics (dual),Dortmund,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g2752960
+Medizininformatik,Dortmund University of Applied Sciences and Arts,Medical Informatics,Dortmund,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g10189
+Medizininformatik,Dortmund University of Applied Sciences and Arts,Medical Informatics with placement semester,Dortmund,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g1521913
+Medizininformatik,Hochschule Niederrhein,Medical Informatics,Krefeld,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g1126848
+Medizininformatik,Hochschule Niederrhein,Medical Informatics (part-time),Krefeld,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g1649596
+Medizininformatik,Hochschule Kaiserslautern (University of Applied Sciences),Medical Informatics,Zweibrücken,Rhineland-Palatinate,,public,False,False,True,Without admission restriction,False,False,g426077
+Medizininformatik,Hochschule Kaiserslautern (University of Applied Sciences),Medical Informatics - degree programme with vocational and academic elements,Zweibrücken,Rhineland-Palatinate,,public,False,False,True,Without admission restriction,False,False,g2761398
+Medizininformatik,Trier University - Trier University of Applied Sciences,Medical Informatics,Trier,Rhineland-Palatinate,,public,False,False,True,Without admission restriction,False,False,g1069184
+Medizininformatik,Deutsche Hochschule für Prävention und Gesundheitsmanagement GmbH (German University of Applied Sciences for Prevention and Health Management),Sports / Health Informatics,Saarbrücken,Saarland,,private,True,False,False,Without admission restriction,False,False,g2752714
+Medizininformatik,West Saxon University of Applied Sciences of Zwickau,Medizinische Informatik,Zwickau,Saxony,,public,False,False,True,Without admission restriction,False,False,g2767394
+Medizininformatik,Lübeck University,Medical Informatics,Lübeck,Schleswig-Holstein,,public,False,False,True,Without admission restriction,False,False,g1122180
+Medizininformatik,IU International University,Medical Informatics,Erfurt,Thuringia,,private,True,False,False,Without admission restriction,False,False,g2759790
+Robotics,AKAD University of Applied Sciences in Stuttgart - state accredited,Mechatronics - Robotics and Automation,Stuttgart,Baden-Württemberg,,private,True,False,False,Without admission restriction,False,False,g2752869
+Robotics,Heilbronn University,Mechatronics and robotics,Heilbronn,Baden-Württemberg,,public,False,False,True,Without admission restriction,False,False,g8873
+Robotics,Heilbronn University,Mechatronics and Robotics (international profile),Heilbronn,Baden-Württemberg,,public,False,False,True,Local admission restriction,True,True,g2753323
+Robotics,Heilbronn University,"Mechatronics and robotics, cooperative",Heilbronn,Baden-Württemberg,,public,True,False,False,Without admission restriction,False,False,g1584975
+Robotics,Augsburg University of Applied Sciences,Artificial Intelligence and Robotics,Augsburg,Bavaria,138.0,public,False,False,True,Without admission restriction,False,False,g2765866
+Robotics,Hochschule für angewandte Wissenschaften Coburg,Automation and Robotics,Coburg,Bavaria,112.0,public,False,False,True,Without admission restriction,False,True,g2762386
+Robotics,Hochschule für angewandte Wissenschaften Coburg,Automation Engineering and Robotics:,Coburg,Bavaria,112.0,public,False,False,True,Without admission restriction,False,False,g1537538
+Robotics,Technical University of Applied Sciences Würzburg-Schweinfurt,Robotics,Schweinfurt,Bavaria,135.0,public,False,False,True,Without admission restriction,False,False,g2752154
+Robotics,Technical University of Applied Sciences Würzburg-Schweinfurt,Robotics,Schweinfurt,Bavaria,135.0,public,False,True,False,Selection procedure / qualifying examination,False,True,g2752193
+Robotics,Technische Hochschule Deggendorf,"Electromobility, Autonomous Driving and Mobile Robotics – International",Deggendorf,Bavaria,104.0,public,False,False,True,Without admission restriction,False,True,g2757139
+Robotics,Technische Hochschule Deggendorf,"Electric mobility, autonomous driving and mobile robotics",Deggendorf,Bavaria,104.0,public,False,False,True,Without admission restriction,False,False,g2752736
+Robotics,Technische Hochschule Ingolstadt,Robotics and Autonomous Systems,Ingolstadt,Bavaria,81.0,public,False,False,True,Without admission restriction,False,False,g434396
+Robotics,University of Applied Sciences Kempten,Robotics,Kempten,Bavaria,221.0,public,False,False,True,Without admission restriction,False,False,g2752779
+Robotics,University of Applied Sciences Rosenheim,Robotic and Machine Intelligence,Rosenheim,Bavaria,177.0,public,False,False,True,Without admission restriction,False,True,g2766480
+Robotics,Berlin University of Applied Sciences,Humanoid Robotics,Berlin,Berlin,,public,False,False,True,Without admission restriction,False,False,g2665954
+Robotics,Constructor University,Robotics and Intelligent Systems,Bremen,Bremen,,private,False,False,False,Selection procedure / qualifying examination,False,True,g1965898
+Robotics,HAWK University of Applied Sciences and Arts Hildesheim/Holzminden/Göttingen,Technical Computer Science and Robotics,Göttingen,Lower Saxony,,public,False,False,True,Without admission restriction,False,False,g2756454
+Robotics,University of Stralsund,Robotics,Stralsund,Mecklenburg-West Pomerania,,public,False,False,True,Without admission restriction,False,False,g2764857
+Robotics,South Westphalia University of Applied Sciences,Robotics,Hagen,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g2753421
+Robotics,"Westfälische Hochschule, University of Applied Sciences Gelsenkirchen, Bocholt, Recklinghausen",Robotics and Automation,Bocholt,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g2755247
+Robotics,"Westfälische Hochschule, University of Applied Sciences Gelsenkirchen, Bocholt, Recklinghausen",Robotics and Automation (degree programme with vocational and academic elements),Bocholt,North Rhine-Westphalia,,public,False,False,True,Without admission restriction,False,False,g2755249
+Robotics,Koblenz University of Applied Sciences,Robotics and Artificial Intelligence,Koblenz,Rhineland-Palatinate,,public,False,False,True,Without admission restriction,False,False,g2762047
+Robotics,Lübeck University,Robotics and Autonomous Systems,Lübeck,Schleswig-Holstein,,public,False,False,True,Without admission restriction,False,False,g2338670
+Robotics,Technische Hochschule Lübeck,Automation and Robotics,Lübeck,Schleswig-Holstein,,public,False,False,True,Without admission restriction,False,False,g507457
+Robotics,Hochschule Schmalkalden,Mechatronics and Robotics,Schmalkalden,Thuringia,,public,False,False,True,Without admission restriction,False,True,g2762314
+Robotics,IU International University,Robotics,Erfurt,Thuringia,,private,True,False,False,Without admission restriction,False,False,g2752732
