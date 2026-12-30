@@ -1,0 +1,143 @@
+year,code,occupation,level,region,score,rating
+2024,261,Mechatronik und Automatisierungstechnik,3,Bavaria,2.3,Engpassberuf
+2025,261,Mechatronik und Automatisierungstechnik,3,Bavaria,2.0,Engpassberuf
+2024,261,Mechatronik und Automatisierungstechnik,4,Bavaria,2.0,Engpassberuf
+2025,261,Mechatronik und Automatisierungstechnik,4,Bavaria,1.8,unter Beobachtung
+2024,261,Mechatronik und Automatisierungstechnik,3,Germany,2.5,Engpassberuf
+2025,261,Mechatronik und Automatisierungstechnik,3,Germany,2.2,Engpassberuf
+2024,261,Mechatronik und Automatisierungstechnik,4,Germany,1.7,unter Beobachtung
+2025,261,Mechatronik und Automatisierungstechnik,4,Germany,1.3,kein Engpassberuf
+2019,2611,Berufe in der Mechatronik,3,Germany,2.3,Engpassberuf
+2020,2611,Berufe in der Mechatronik,3,Germany,2.2,Engpassberuf
+2021,2611,Berufe in der Mechatronik,3,Germany,1.5,unter Beobachtung
+2022,2611,Berufe in der Mechatronik,3,Germany,2.3,Engpassberuf
+2023,2611,Berufe in der Mechatronik,3,Germany,2.0,Engpassberuf
+2024,2611,Berufe in der Mechatronik,3,Germany,2.5,Engpassberuf
+2025,2611,Berufe in der Mechatronik,3,Germany,2.4,Engpassberuf
+2019,2611,Berufe in der Mechatronik,4,Germany,2.2,Engpassberuf
+2020,2611,Berufe in der Mechatronik,4,Germany,1.5,unter Beobachtung
+2021,2611,Berufe in der Mechatronik,4,Germany,1.7,unter Beobachtung
+2022,2611,Berufe in der Mechatronik,4,Germany,2.2,Engpassberuf
+2023,2611,Berufe in der Mechatronik,4,Germany,1.7,unter Beobachtung
+2024,2611,Berufe in der Mechatronik,4,Germany,1.8,unter Beobachtung
+2025,2611,Berufe in der Mechatronik,4,Germany,1.0,kein Engpassberuf
+2019,2612,Berufe in der Automatisierungstechnik,3,Germany,2.2,Engpassberuf
+2020,2612,Berufe in der Automatisierungstechnik,3,Germany,2.2,Engpassberuf
+2021,2612,Berufe in der Automatisierungstechnik,3,Germany,2.3,Engpassberuf
+2022,2612,Berufe in der Automatisierungstechnik,3,Germany,2.3,Engpassberuf
+2023,2612,Berufe in der Automatisierungstechnik,3,Germany,2.5,Engpassberuf
+2024,2612,Berufe in der Automatisierungstechnik,3,Germany,2.3,Engpassberuf
+2025,2612,Berufe in der Automatisierungstechnik,3,Germany,2.0,Engpassberuf
+2019,2612,Berufe in der Automatisierungstechnik,4,Germany,2.2,Engpassberuf
+2020,2612,Berufe in der Automatisierungstechnik,4,Germany,2.0,Engpassberuf
+2021,2612,Berufe in der Automatisierungstechnik,4,Germany,1.8,unter Beobachtung
+2022,2612,Berufe in der Automatisierungstechnik,4,Germany,2.2,Engpassberuf
+2023,2612,Berufe in der Automatisierungstechnik,4,Germany,1.7,unter Beobachtung
+2024,2612,Berufe in der Automatisierungstechnik,4,Germany,1.7,unter Beobachtung
+2025,2612,Berufe in der Automatisierungstechnik,4,Germany,1.5,unter Beobachtung
+2024,262,Energietechnik,4,Bavaria,2.3,Engpassberuf
+2025,262,Energietechnik,4,Bavaria,1.5,unter Beobachtung
+2024,262,Energietechnik,3,Germany,2.0,Engpassberuf
+2025,262,Energietechnik,3,Germany,2.2,Engpassberuf
+2024,262,Energietechnik,4,Germany,1.5,unter Beobachtung
+2025,262,Energietechnik,4,Germany,1.3,kein Engpassberuf
+2019,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",3,Germany,1.8,unter Beobachtung
+2020,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",3,Germany,1.5,unter Beobachtung
+2021,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",3,Germany,1.4,kein Engpassberuf
+2022,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",3,Germany,2.0,Engpassberuf
+2023,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",3,Germany,1.8,unter Beobachtung
+2024,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",3,Germany,2.0,Engpassberuf
+2025,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",3,Germany,1.7,unter Beobachtung
+2019,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",4,Germany,1.4,kein Engpassberuf
+2020,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",4,Germany,1.2,kein Engpassberuf
+2021,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",4,Germany,1.3,kein Engpassberuf
+2022,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",4,Germany,1.6,unter Beobachtung
+2023,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",4,Germany,1.3,kein Engpassberuf
+2024,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",4,Germany,1.3,kein Engpassberuf
+2025,2623,"Berufe i.d. Energie-, Kraftwerkstechnik",4,Germany,1.5,unter Beobachtung
+2019,2624,Berufe i.d. regenerativen Energietechnik,3,Germany,1.8,unter Beobachtung
+2020,2624,Berufe i.d. regenerativen Energietechnik,3,Germany,1.5,unter Beobachtung
+2021,2624,Berufe i.d. regenerativen Energietechnik,3,Germany,2.0,Engpassberuf
+2022,2624,Berufe i.d. regenerativen Energietechnik,3,Germany,2.3,Engpassberuf
+2023,2624,Berufe i.d. regenerativen Energietechnik,3,Germany,2.2,Engpassberuf
+2024,2624,Berufe i.d. regenerativen Energietechnik,3,Germany,2.2,Engpassberuf
+2021,2624,Berufe i.d. regenerativen Energietechnik,4,Germany,1.8,unter Beobachtung
+2022,2624,Berufe i.d. regenerativen Energietechnik,4,Germany,1.5,unter Beobachtung
+2023,2624,Berufe i.d. regenerativen Energietechnik,4,Germany,1.3,kein Engpassberuf
+2024,2624,Berufe i.d. regenerativen Energietechnik,4,Germany,1.0,kein Engpassberuf
+2025,2624,Berufe i.d. regenerativen Energietechnik,4,Germany,1.2,kein Engpassberuf
+2019,4111,Berufe in der Statistik,4,Germany,1.8,unter Beobachtung
+2020,4111,Berufe in der Statistik,4,Germany,1.4,kein Engpassberuf
+2021,4111,Berufe in der Statistik,4,Germany,0.6,kein Engpassberuf
+2022,4111,Berufe in der Statistik,4,Germany,0.6,kein Engpassberuf
+2023,4111,Berufe in der Statistik,4,Germany,0.8,kein Engpassberuf
+2024,4111,Berufe in der Statistik,4,Germany,1.2,kein Engpassberuf
+2025,4111,Berufe in der Statistik,4,Germany,1.6,unter Beobachtung
+2024,431,Informatik,3,Bavaria,1.7,unter Beobachtung
+2025,431,Informatik,3,Bavaria,1.8,unter Beobachtung
+2024,431,Informatik,4,Bavaria,1.8,unter Beobachtung
+2025,431,Informatik,4,Bavaria,1.5,unter Beobachtung
+2024,431,Informatik,3,Germany,1.5,unter Beobachtung
+2025,431,Informatik,3,Germany,1.3,kein Engpassberuf
+2024,431,Informatik,4,Germany,1.5,unter Beobachtung
+2025,431,Informatik,4,Germany,1.7,unter Beobachtung
+2019,4310,Berufe in der Informatik (o.S.),3,Germany,2.0,Engpassberuf
+2020,4310,Berufe in der Informatik (o.S.),3,Germany,2.0,Engpassberuf
+2022,4310,Berufe in der Informatik (o.S.),3,Germany,1.5,unter Beobachtung
+2023,4310,Berufe in der Informatik (o.S.),3,Germany,1.5,unter Beobachtung
+2024,4310,Berufe in der Informatik (o.S.),3,Germany,1.5,unter Beobachtung
+2025,4310,Berufe in der Informatik (o.S.),3,Germany,2.0,Engpassberuf
+2019,4310,Berufe in der Informatik (o.S.),4,Germany,1.6,unter Beobachtung
+2020,4310,Berufe in der Informatik (o.S.),4,Germany,1.6,unter Beobachtung
+2021,4310,Berufe in der Informatik (o.S.),4,Germany,1.5,unter Beobachtung
+2022,4310,Berufe in der Informatik (o.S.),4,Germany,1.8,unter Beobachtung
+2023,4310,Berufe in der Informatik (o.S.),4,Germany,1.8,unter Beobachtung
+2024,4310,Berufe in der Informatik (o.S.),4,Germany,1.7,unter Beobachtung
+2025,4310,Berufe in der Informatik (o.S.),4,Germany,1.7,unter Beobachtung
+2019,4313,Berufe in der Bio- und Medizininformatik,4,Germany,2.4,Engpassberuf
+2020,4313,Berufe in der Bio- und Medizininformatik,4,Germany,2.2,Engpassberuf
+2021,4313,Berufe in der Bio- und Medizininformatik,4,Germany,1.6,unter Beobachtung
+2022,4313,Berufe in der Bio- und Medizininformatik,4,Germany,1.8,unter Beobachtung
+2023,4313,Berufe in der Bio- und Medizininformatik,4,Germany,1.6,unter Beobachtung
+2024,4313,Berufe in der Bio- und Medizininformatik,4,Germany,0.8,kein Engpassberuf
+2025,4313,Berufe in der Bio- und Medizininformatik,4,Germany,1.0,kein Engpassberuf
+2024,433,"IT-Netzwerkt.,-Koord.,-Administr.,-Orga.",3,Bavaria,1.5,unter Beobachtung
+2025,433,"IT-Netzwerkt.,-Koord.,-Administr.,-Orga.",3,Bavaria,1.2,kein Engpassberuf
+2024,433,"IT-Netzwerkt.,-Koord.,-Administr.,-Orga.",4,Bavaria,1.3,kein Engpassberuf
+2025,433,"IT-Netzwerkt.,-Koord.,-Administr.,-Orga.",4,Bavaria,0.8,kein Engpassberuf
+2024,433,"IT-Netzwerkt.,-Koord.,-Administr.,-Orga.",3,Germany,1.3,kein Engpassberuf
+2025,433,"IT-Netzwerkt.,-Koord.,-Administr.,-Orga.",3,Germany,1.2,kein Engpassberuf
+2024,433,"IT-Netzwerkt.,-Koord.,-Administr.,-Orga.",4,Germany,1.2,kein Engpassberuf
+2025,433,"IT-Netzwerkt.,-Koord.,-Administr.,-Orga.",4,Germany,0.6,kein Engpassberuf
+2023,4338,"IT-Netzwerkt.,-Koord.,-Admin.,-Org.(ssT)",3,Germany,1.8,unter Beobachtung
+2024,4338,"IT-Netzwerkt.,-Koord.,-Admin.,-Org.(ssT)",3,Germany,1.5,unter Beobachtung
+2025,4338,"IT-Netzwerkt.,-Koord.,-Admin.,-Org.(ssT)",3,Germany,0.8,kein Engpassberuf
+2019,4338,"IT-Netzwerkt.,-Koord.,-Admin.,-Org.(ssT)",4,Germany,1.5,unter Beobachtung
+2020,4338,"IT-Netzwerkt.,-Koord.,-Admin.,-Org.(ssT)",4,Germany,1.5,unter Beobachtung
+2021,4338,"IT-Netzwerkt.,-Koord.,-Admin.,-Org.(ssT)",4,Germany,1.2,kein Engpassberuf
+2022,4338,"IT-Netzwerkt.,-Koord.,-Admin.,-Org.(ssT)",4,Germany,1.8,unter Beobachtung
+2023,4338,"IT-Netzwerkt.,-Koord.,-Admin.,-Org.(ssT)",4,Germany,1.5,unter Beobachtung
+2024,4338,"IT-Netzwerkt.,-Koord.,-Admin.,-Org.(ssT)",4,Germany,1.3,kein Engpassberuf
+2025,4338,"IT-Netzwerkt.,-Koord.,-Admin.,-Org.(ssT)",4,Germany,1.5,unter Beobachtung
+2024,434,Softwareentwicklung und Programmierung,3,Bavaria,2.2,Engpassberuf
+2025,434,Softwareentwicklung und Programmierung,3,Bavaria,2.0,Engpassberuf
+2024,434,Softwareentwicklung und Programmierung,4,Bavaria,2.3,Engpassberuf
+2025,434,Softwareentwicklung und Programmierung,4,Bavaria,1.8,unter Beobachtung
+2024,434,Softwareentwicklung und Programmierung,3,Germany,1.8,unter Beobachtung
+2025,434,Softwareentwicklung und Programmierung,3,Germany,1.7,unter Beobachtung
+2024,434,Softwareentwicklung und Programmierung,4,Germany,2.2,Engpassberuf
+2025,434,Softwareentwicklung und Programmierung,4,Germany,1.8,unter Beobachtung
+2019,4341,Berufe in der Softwareentwicklung,3,Germany,2.3,Engpassberuf
+2020,4341,Berufe in der Softwareentwicklung,3,Germany,1.8,unter Beobachtung
+2021,4341,Berufe in der Softwareentwicklung,3,Germany,2.0,Engpassberuf
+2022,4341,Berufe in der Softwareentwicklung,3,Germany,2.5,Engpassberuf
+2023,4341,Berufe in der Softwareentwicklung,3,Germany,2.3,Engpassberuf
+2024,4341,Berufe in der Softwareentwicklung,3,Germany,1.8,unter Beobachtung
+2025,4341,Berufe in der Softwareentwicklung,3,Germany,1.5,unter Beobachtung
+2019,4341,Berufe in der Softwareentwicklung,4,Germany,2.8,Engpassberuf
+2020,4341,Berufe in der Softwareentwicklung,4,Germany,2.7,Engpassberuf
+2021,4341,Berufe in der Softwareentwicklung,4,Germany,2.5,Engpassberuf
+2022,4341,Berufe in der Softwareentwicklung,4,Germany,2.3,Engpassberuf
+2023,4341,Berufe in der Softwareentwicklung,4,Germany,2.7,Engpassberuf
+2024,4341,Berufe in der Softwareentwicklung,4,Germany,2.2,Engpassberuf
+2025,4341,Berufe in der Softwareentwicklung,4,Germany,1.7,unter Beobachtung

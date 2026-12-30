@@ -11,7 +11,9 @@ Method & Ethics:
 """
 
 import re
+import sys
 import time
+from datetime import date
 from html import unescape
 from pathlib import Path
 from urllib.robotparser import RobotFileParser
@@ -21,6 +23,8 @@ import requests
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 OUT_FILE = PROJECT_DIR / "data" / "processed" / "job_market.csv"
+SNAPSHOT_FILE = PROJECT_DIR / "data" / "processed" / "job_market_snapshots.csv"
+FIRST_SNAPSHOT_DATE = "2026-12-10"
 
 BASE_URL = "https://www.stellenmarkt.de"
 USER_AGENT = "study-program-analysis (university student project, OTH Amberg-Weiden)"
@@ -85,10 +89,26 @@ def main():
             "source": url,
         })
 
-    OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     df = pd.DataFrame(rows, columns=["candidate", "jobs_value", "source"])
+    if "--snapshot" in sys.argv:
+        save_snapshot(df)
+        return
+    OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT_FILE, index=False, encoding="utf-8")
     print(f"\nSaved {OUT_FILE} ({len(df)} rows).")
+
+
+def save_snapshot(new):
+    """Keep every snapshot: the first one (job_market.csv, 10.12.2026) and today's, one row per day and field."""
+    if SNAPSHOT_FILE.exists():
+        old = pd.read_csv(SNAPSHOT_FILE)
+    else:
+        old = pd.read_csv(OUT_FILE).assign(date=FIRST_SNAPSHOT_DATE)
+    today = new.assign(date=date.today().isoformat())
+    both = pd.concat([old[old["date"] != today["date"].iloc[0]], today])[["date", "candidate", "jobs_value", "source"]]
+    both.to_csv(SNAPSHOT_FILE, index=False, encoding="utf-8")
+    print(both.pivot(index="candidate", columns="date", values="jobs_value").to_string())
+    print(f"\nSaved {SNAPSHOT_FILE}. job_market.csv (used by the score) is unchanged.")
 
 
 if __name__ == "__main__":

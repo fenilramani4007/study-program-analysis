@@ -68,6 +68,14 @@ def variants(raw):
     yield "competition: DAAD, within 100 km of Amberg", raw.assign(**{COMP: daad["near_100km"]})
     yield "competition: DAAD, all of Germany (public)", raw.assign(**{COMP: daad["germany"]})
     yield "demand: NC share of all DAAD programmes in Germany", raw.assign(**{NC: daad["nc_share_germany_pct"]})
+    # Added 30.12.2026: official shortage scores of the Federal Employment Agency (ba_labour_market.py)
+    # and a second count of job ads on another day (job_market.py --snapshot)
+    ba = pd.read_csv(DATA / "ba_shortage.csv", index_col=0).reindex(raw.index)
+    yield "jobs: BA shortage score 2025, Bavaria", raw.assign(**{JOBS: ba["bavaria_group_2025"]})
+    yield "jobs: BA shortage score 2025, Germany (detailed)", raw.assign(**{JOBS: ba["germany_2025"]})
+    yield "jobs: BA shortage trend 2019 -> 2025, Germany", raw.assign(**{JOBS: ba["germany_change_2019_2025"]})
+    snap = pd.read_csv(DATA / "job_market_snapshots.csv").query("date == '2026-12-30'").set_index("candidate")
+    yield "jobs: second job-ad count (30.12.2026)", raw.assign(**{JOBS: snap["jobs_value"].reindex(raw.index)})
 
 
 def bavarian_trend(national):

@@ -6,10 +6,13 @@ Informatik (EMI).
 **Question:** Which new Bachelor programme would attract students and fit EMI, and does public data
 support what AI chatbots recommend?
 
-**Status (10.12.2026):** data analysis and semester plan finished. Open: the report.
+**Status (30.12.2026):** data analysis and semester plan finished; extra sources added (Wikipedia, DAAD, Federal
+Employment Agency, KMK forecasts, DZHW dropout, second job-ad count). Open: the report.
 
 **Answer:** Cybersecurity (65.8 points of 100), ahead of Games (56.7) and Robotics (55.8). It is first in 20
-of 30 tests (2 shared with Robotics) and never lower than 4th, so our data supports the AI answers (9 of 9 put Cybersecurity first).
+of 34 tests (2 shared with Robotics), so our data mostly supports the AI answers (9 of 9 put Cybersecurity first).
+Its weakest point is the job market: with the official shortage scores of the Federal Employment Agency it falls to
+5th–6th, while Robotics (mechatronics/automation) is a shortage occupation in Germany and Bavaria.
 The main weak spot: Robotics comes first when competition is counted within 100 km of Amberg or across Germany
 with the directories; with the complete DAAD list both share first place there.
 Its strengths: a strong job market, Cybersecurity programmes attract about as many students as Informatik at
@@ -45,12 +48,15 @@ To rebuild the data, run the scripts in this order:
 | 3 Public interest (check) | `wikipedia_interest.py` | – (downloads from the Wikimedia Pageviews API, saved in `data/raw/wikipedia/`) |
 | 4 Competition | `competition_analysis.py`, `competition_public.py`, `competition_levels.py` | – |
 | 4 Competition, DAAD list (check) | `daad_programmes.py` | DAAD programme list in `data/raw/daad/` (shared by another student, not in this repo) |
-| 5 Job market | `job_market.py` | – |
+| 3 Future students (context) | `kmk_demand.py` | KMK forecast tables in `data/raw/kmk/` (download links in the script) |
+| 5 Job market | `job_market.py` (`--snapshot` for a second count, kept apart from the score) | – |
+| 5 Shortage per occupation (check) | `ba_labour_market.py` | BA Engpassanalyse table `epa_2025.csv` in `data/raw/ba/` (download link in the script) |
 | 6 Scores, 8 Plan, 7 Charts | `scoring.py`, `robustness.py`, `semester_plan.py`, `charts.py` | results of the steps above |
 
 Tables made by hand, each row with its source: `data/manual/module_review.csv` (module reuse),
 `programme_intake.csv` and `programme_trends.csv` (real student numbers), `programme_supply_germany.csv`
 (programmes in Germany), `job_search_terms.csv` (job ads for other search words), `professor_areas.csv`
-(subject areas of EMI's professors, no names) and `semester_plan_cybersecurity.csv` (7-semester plan).
+(subject areas of EMI's professors, no names), `ba_engpass_report_2019.csv` (BA reports 2019), `dzhw_dropout.csv`
+(dropout rates) and `semester_plan_cybersecurity.csv` (7-semester plan).
 
 Never commit `.env` or anything in `data/raw/`.
