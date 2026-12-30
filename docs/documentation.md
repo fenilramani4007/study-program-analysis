@@ -35,6 +35,7 @@ and a general one would not be really new.
 | Skilled-worker shortage | Federal Employment Agency (BA Statistik), Engpassanalyse, table download for 2019–2025 (30.12.2026); BA reports "Gemeldete Arbeitsstellen nach Berufen (Engpassanalyse)", Germany, July and December 2019; BA reports on IT jobs ("Arbeitsmarkt kompakt: IKT", June 2026; "Blickpunkt Arbeitsmarkt: Akademikerinnen und Akademiker – Informatik", August 2026) | official shortage score per occupation, Germany 2019–2025, Bavaria 2024–2025 (robustness tests, not scored); IT job market as context |
 | Future students | Conference of Education Ministers (KMK): forecast of first-years 2024–2035 (table annex, 17.09.2025); Dokumentation 251, forecast of school leavers 2025–2040; Klemm (2026) as a critical view | will there be students in Bavaria when a programme starts (context, not scored) |
 | Dropout | DZHW Brief 03/2020 and 05/2022, dropout rates of German Bachelor students by subject and type of university | risk of a programme (context, not scored) |
+| All sources in one table | source log with date, access method, use and status of every source, including the ones left out | `docs/data_inventory.md` (made by `src/data_inventory.py`) |
 | EMI staff | public staff page of EMI (subject area of each professor, December 2026) | can EMI teach it? (counts only, no names) |
 
 **Rules for collecting data.** We checked each website's robots.txt, named our scripts honestly as a
@@ -330,8 +331,9 @@ All occupations in 2019: 127 days and 235 unemployed per 100 vacancies in German
   development (2.0) is still at the shortage line.
 - **This is counter-evidence for Cybersecurity's job score**, which rests on job ads. With the BA level as the job
   value, Cybersecurity is 6th (Bavaria) or 5th (Germany) and Games is first; with the BA trend Cybersecurity is
-  first, because its (low) value did not fall. Caution: 4338 is a mixed "other" code, so IT security itself is not
-  measured.
+  first, because its (low) value did not fall. Caution: IT security has no occupation code of its own (none was added in the 2020 revision
+  of the KldB); BIBB describes it as a task of the IT network occupations (433). 4338 is a mixed "other" code in
+  that group, so IT security itself is not measured.
 - **Job ads counted again on 30.12.2026:** 49 for Cybersecurity (10.12.: 47), 50 for Data Science (45), 67 for
   Robotics (71). The order of Cybersecurity and Data Science swaps, which is enough to make Data Science first in
   that test: small job counts make this criterion fragile.

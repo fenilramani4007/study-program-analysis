@@ -24,6 +24,7 @@ A 7-semester plan (210 ECTS) shows how EMI could run it: 72 % of the taught cred
 EMI already has, and 8 new modules start from semester 3 on (documentation, section 4).
 
 - Method, results and limitations: [docs/documentation.md](docs/documentation.md)
+- All data sources (used, blocked, left out): [docs/data_inventory.md](docs/data_inventory.md)
 - AI answers and their claims: [baseline/summary.md](baseline/summary.md)
 - Plan and progress: [docs/plan.md](docs/plan.md)
 
@@ -52,6 +53,7 @@ To rebuild the data, run the scripts in this order:
 | 5 Job market | `job_market.py` (`--snapshot` for a second count, kept apart from the score) | – |
 | 5 Shortage per occupation (check) | `ba_labour_market.py` | BA Engpassanalyse table `epa_2025.csv` in `data/raw/ba/` (download link in the script) |
 | 6 Scores, 8 Plan, 7 Charts | `scoring.py`, `robustness.py`, `semester_plan.py`, `charts.py` | results of the steps above |
+| Source log | `data_inventory.py` (writes `docs/data_inventory.md`) | – |
 
 Tables made by hand, each row with its source: `data/manual/module_review.csv` (module reuse),
 `programme_intake.csv` and `programme_trends.csv` (real student numbers), `programme_supply_germany.csv`
