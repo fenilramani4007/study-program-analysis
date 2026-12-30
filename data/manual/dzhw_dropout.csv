@@ -1,0 +1,18 @@
+brief;graduates_year;university_type;subject;dropout_pct;dropout_pct_longer_study_counted;note
+DZHW Brief 03/2020;2018;Fachhochschule;Ingenieurwissenschaften;32;;text p. 6-7
+DZHW Brief 03/2020;2018;Fachhochschule;Informatik;37;;text p. 6-7
+DZHW Brief 03/2020;2018;Fachhochschule;Elektrotechnik;37;;text p. 6-7
+DZHW Brief 03/2020;2018;Fachhochschule;Maschinenbau;35;;text p. 6-7
+DZHW Brief 03/2020;2018;Fachhochschule;Bauingenieurwesen;32;;text p. 6-7
+DZHW Brief 03/2020;2018;Universitaet;Informatik;44;;text p. 5
+DZHW Brief 03/2020;2018;Universitaet;Elektrotechnik;46;;text p. 5
+DZHW Brief 03/2020;2018;Universitaet;Maschinenbau;35;;text p. 5
+DZHW Brief 05/2022;2020;HAW;Ingenieurwissenschaften;34;30;text after Abb. 4
+DZHW Brief 05/2022;2020;HAW;Informatik;33;30;text after Abb. 4
+DZHW Brief 05/2022;2020;HAW;Elektrotechnik;46;44;text after Abb. 4
+DZHW Brief 05/2022;2020;HAW;Maschinenbau;37;32;text after Abb. 4
+DZHW Brief 05/2022;2020;HAW;Bauingenieurwesen;34;30;text after Abb. 4
+DZHW Brief 05/2022;2020;HAW;Mathematik, Naturwissenschaften;41;39;text before Abb. 4
+DZHW Brief 05/2022;2020;Universitaet;Informatik;;42;text, Bachelor at universities
+DZHW Brief 05/2022;2020;Universitaet;Elektrotechnik;;44;text, Bachelor at universities
+DZHW Brief 05/2022;2020;Universitaet;Maschinenbau;;33;text, Bachelor at universities

@@ -1,0 +1,18 @@
+report;period;kldb_group;group_name;vacancy_days;vacancy_days_change;unemployed_per_100_vacancies;page
+2019-07;Aug 2018 - Jul 2019;261;Mechatronik und Automatisierungstechnik;161;;50;
+2019-07;Aug 2018 - Jul 2019;262;Energietechnik;182;;52;
+2019-07;Aug 2018 - Jul 2019;431;Informatik;117;;83;
+2019-07;Aug 2018 - Jul 2019;432;IT-Systemanalyse, Anwenderberatung, IT-Vertrieb;146;;;
+2019-07;Aug 2018 - Jul 2019;433;IT-Netzwerktechnik, -Koordination, -Administration, -Organisation;126;;;
+2019-07;Aug 2018 - Jul 2019;434;Softwareentwicklung und Programmierung;175;;126;
+2019-07;Aug 2018 - Jul 2019;all;Insgesamt;121;;;
+2019-12;Jan 2019 - Dec 2019;261;Mechatronik und Automatisierungstechnik;171;14;57;24 (table 4.2)
+2019-12;Jan 2019 - Dec 2019;262;Energietechnik;191;15;54;24 (table 4.2)
+2019-12;Jan 2019 - Dec 2019;263;Elektrotechnik;153;14;100;24 (table 4.2)
+2019-12;Jan 2019 - Dec 2019;411;Mathematik und Statistik;108;35;348;24 (table 4.2)
+2019-12;Jan 2019 - Dec 2019;431;Informatik;114;2;85;24 (table 4.2)
+2019-12;Jan 2019 - Dec 2019;432;IT-Systemanalyse, Anwenderberatung, IT-Vertrieb;150;10;165;24 (table 4.2)
+2019-12;Jan 2019 - Dec 2019;433;IT-Netzwerktechnik, -Koordination, -Administration, -Organisation;129;4;230;24 (table 4.2)
+2019-12;Jan 2019 - Dec 2019;434;Softwareentwicklung und Programmierung;177;10;134;24 (table 4.2)
+2019-12;Jan 2019 - Dec 2019;all;Insgesamt;127;12;235;13 (table 2)
+2019-12;Jan 2019 - Dec 2019;Bayern;Bayern, all occupations;136;14;156;17 (table 3)
