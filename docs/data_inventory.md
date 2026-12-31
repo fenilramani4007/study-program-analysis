@@ -21,7 +21,7 @@ Made by `src/data_inventory.py`. Links and scripts: `data/processed/data_invento
 | Competition | Study directory studieren-studium.com | studieren-studium.com | 2026-12-05 | script (robots.txt checked, waits) | score (competition) | used | 130 |  |
 | Competition | Study directory studis-online.de, today and on archive.org | studis-online.de, Internet Archive | 2026-12-10 | by hand | test | used | 12 | programmes in Germany then and now |
 | Competition | 13 programme pages of Bavarian universities | universities | 2026-12-05 | by hand | score (check) | used | 75 |  |
-| Competition | DAAD list of all degree programmes (22,565) | DAAD (based on Hochschulkompass) | 2026-12-30 | shared by another student (DAAD offline for us) | test | used | 173 | raw file not in the repo; checked against our hand count |
+| Competition | DAAD list of all degree programmes (22,565) | DAAD (based on Hochschulkompass) | 2026-12-12 (by the student), 2026-12-30 (received) | shared by another student (JSON address behind the DAAD finder; robots.txt of api.daad.de allows all, archived copy 2021) | test | used | 173 | raw file not in the repo; checked against our hand count |
 | Competition | DAAD programme finder, Wissenschaft weltoffen | DAAD | 2026-12-18, 2026-12-25 | - | - | blocked |  | offline after a cyberattack on 17.12.2026 |
 | Competition | Hochschulkompass | German Rectors' Conference | 2026-12-18, 2026-12-25 | - | - | blocked |  | HTTP 503 |
 | Competition | Accreditation database | Akkreditierungsrat | 2026-12-18 | browser by hand only | - | left out |  | robots.txt forbids /api/; list cannot be filtered by state |

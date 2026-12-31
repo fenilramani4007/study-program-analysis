@@ -54,8 +54,19 @@ never the pages with lecturer names.
 
 Our competition score therefore stays based on the two study directories and the 13 university pages
 checked by hand. On 30.12. we received the DAAD programme list from [NAME], a student working on the same
-project, who had collected it before DAAD went offline ([DATE, METHOD: to be added]). It is not in this
+project, who had collected it on 12.12.2026, before DAAD went offline. It is not in this
 repository (only our counts are), and we did not take it on trust: see "Competition in the DAAD database".
+
+*How it was collected (from the student's README and scripts, which we read):* the DAAD programme finder
+("All degree programmes in Germany", data of the German Rectors' Conference) loads its data from a JSON address,
+`api.daad.de/api/ajax/hsk/list/en`, found with the browser's developer tools. A Python script asked this
+address for 100 programmes per page, with an honest User-Agent ("Student project OTH Amberg-Weiden"), 2 seconds
+between requests, longer waits after an error, and a cache so that no page was loaded twice; no login and no
+key. Lists over about 10,000 results were split by subject group, degree and state. Two extra runs added the
+teaching language and the admission mode. Result: 22,565 of the 22,606 programmes DAAD listed (99.8 %).
+*robots.txt:* DAAD was still offline on 31.12., so we checked archived copies (Internet Archive):
+`api.daad.de/robots.txt` (28.03.2021) allows everything (`User-agent: *`, no Disallow);
+`www.daad.de/robots.txt` (05.09.2026) only blocks other folders. The script itself did not check robots.txt.
 
 ## 3. Scoring
 

@@ -78,7 +78,9 @@ SOURCES = [
      "links in competition_analysis.py", "2026-12-05", "by hand", "competition_analysis.py",
      "competition_programs.csv", "score (check)", USED, ""),
     ("Competition", "DAAD list of all degree programmes (22,565)", "DAAD (based on Hochschulkompass)",
-     "https://www.daad.de", "2026-12-30", "shared by another student (DAAD offline for us)",
+     "https://api.daad.de/api/ajax/hsk/list/en", "2026-12-12 (by the student), 2026-12-30 (received)",
+     "shared by another student (JSON address behind the DAAD finder; robots.txt of api.daad.de allows all, "
+     "archived copy 2021)",
      "daad_programmes.py", "daad_competition.csv", "test", USED,
      "raw file not in the repo; checked against our hand count"),
     ("Competition", "DAAD programme finder, Wissenschaft weltoffen", "DAAD", "https://www.daad.de",
