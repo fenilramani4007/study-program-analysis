@@ -47,6 +47,30 @@ BENCHMARKS = {
         "https://www.hochschule-ruhr-west.de/content/download/5858/file/Modulhandbuch_EnergieinformatikBPO2024.pdf"),
 }
 
+# Master benchmarks (new 31.12.2026, for the M.Sc. analysis in master_analysis.py). One public HAW Master per
+# candidate, found by web search; Bavarian where a technical one with a public handbook exists.
+# No Energieinformatik Master exists in the DAAD list (07.12.2026), so it has no benchmark.
+MASTER_BENCHMARKS = {
+    "master_cybersecurity_thd": (
+        "Cybersecurity", "TH Deggendorf", "Cyber Security (M.Eng.)", "Modulhandbuch MCY 2026",
+        "https://th-deg.de/Studierende/Antraege-und-Organisatorisches/Modulhandbuecher/Weiterbildend/Modulhandbuch_MCY-2026.pdf"),
+    "master_robotics_thd": (
+        "Robotics", "TH Deggendorf", "Robotics (M.Eng.)", "Modulhandbuch MRO",
+        "https://www.th-deg.de/Studierende/Antraege-und-Organisatorisches/Modulhandbuecher/modulhandbuch_mro.pdf"),
+    "master_games_kempten": (
+        "Games", "HS Kempten", "Game Engineering und Visual Computing (M.Sc.)", "Modulhandbuch WS 2026/27",
+        "https://www.hs-kempten.de/fileadmin/Fakultaet/IF/Stg/ma/Game_Engineering_und_Visual_Computing/WS2627_MG_Modulhandbuch.pdf"),
+    "master_datascience_coburg": (
+        "Data Science", "HS Coburg", "Data Science (M.Sc.)", "Modulhandbuch SoSe 2026",
+        "https://www.hs-coburg.de/wp-content/uploads/2025/05/Modulhandbuch_DS__SoSe26.pdf"),
+    # FH Dortmund (first choice) skipped: its robots.txt could not be read on 31.12.2026.
+    # Joint programme of Hochschule Heilbronn (HAW) and Universität Heidelberg.
+    "master_medinf_hdhn": (
+        "Medizininformatik", "HS Heilbronn / Univ. Heidelberg", "Medizinische Informatik (M.Sc.)",
+        "Modulhandbuch 26.07.2024",
+        "https://backend.uni-heidelberg.de/de/dokumente/modulhandbuch-medizinische-informatik-ma-2024-07-26/download"),
+}
+
 
 def allowed_by_robots(url):
     """Ask the website's robots.txt whether we may download this file."""
@@ -64,7 +88,7 @@ def allowed_by_robots(url):
 def download_all():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     first = True
-    for key, (_, university, programme, _, url) in BENCHMARKS.items():
+    for key, (_, university, programme, _, url) in {**BENCHMARKS, **MASTER_BENCHMARKS}.items():
         out_file = OUT_DIR / f"{key}.pdf"
         if out_file.exists():
             print(f"  skip (already there): {out_file.name}")

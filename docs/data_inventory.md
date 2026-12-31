@@ -7,6 +7,7 @@ Made by `src/data_inventory.py`. Links and scripts: `data/processed/data_invento
 | AI baseline | Answers of GPT-6, Claude Opus 5.5, Gemini (9 runs) | OpenAI, Anthropic, Google | 2026-12-02, 2026-12-05 | by hand (chat, web search on) | question to check | used |  | all 9 runs chose Cybersecurity |
 | Demand | GENESIS tables 21311-0012, 21311-0015 | Destatis | 2026-12-02 | API with free personal token | score (demand) | used | 49896 | first-years per subject 1998-2025 |
 | Demand | Report table 21311-13 | Destatis | 2026-12-02 | download | score (demand) | used | 3680 |  |
+| Demand | Report tables 21311-17, WS 2022/23-2025/26 (Master students per subject) | Destatis | 2026-12-31 | report files already downloaded, read by script | M.Sc. score (demand) | used | 7 | all students in the Master, German and international together |
 | Demand | Admission statutes (Zulassungszahlsatzungen) | TH Ingolstadt, OTH Regensburg, TH Nuernberg, OTH Amberg-Weiden | 2026-12-05 | download, read by hand | score (NC share) | used | 19 |  |
 | Demand | Statistical report B III 1 (WS 2019/20-2024/25) | Bavarian statistics office | 2026-12-18 | download of public Excel files | test | used | 12 |  |
 | Demand | Statistics database statistikdaten.bayern.de | Bavarian statistics office | 2026-12-05 | - | - | blocked |  | robots.txt forbids /genesis/online/; not used |
@@ -28,6 +29,7 @@ Made by `src/data_inventory.py`. Links and scripts: `data/processed/data_invento
 | Modules | EMI timetables SS 2026, WS 2026/27 | OTH Amberg-Weiden (internal) | 2026-12-05 | PDFs, module lists only | reuse check | used | 254 | internal; never in the repo; no lecturer names read |
 | Modules | EMI module handbooks (May 2026) | OTH Amberg-Weiden | 2026-12-05 | download | reuse check, semester plan | used | 254 |  |
 | Modules | One real curriculum per candidate (7 module handbooks) | THI, HS Kempten, OTH Regensburg, HRW | 2026-12-05 | download | reuse check | used | 283 |  |
+| Modules | One real Master curriculum per candidate (5 module handbooks) | TH Deggendorf, HS Kempten, HS Coburg, HS Heilbronn / Univ. Heidelberg | 2026-12-31 | download (robots.txt checked, waits) | M.Sc. reuse check | used | 36 | FH Dortmund skipped: its robots.txt could not be read; no Energieinformatik Master exists |
 | Modules | EMI staff page | OTH Amberg-Weiden | 2026-12-10 | by hand | feasibility | used | 37 | subject areas only, no names |
 | Jobs | stellenmarkt.de job ads, one word per field | stellenmarkt.de | 2026-12-10, 2026-12-30 | script (robots.txt checked, waits) | score (jobs, 10.12.); test (30.12.) | used | 14 |  |
 | Jobs | stellenmarkt.de, 9 other search words | stellenmarkt.de | 2026-12-10 | by hand | test | used | 16 |  |
@@ -40,4 +42,4 @@ Made by `src/data_inventory.py`. Links and scripts: `data/processed/data_invento
 | Jobs | KldB 2010, revision 2020 (list of changes) | BIBB / Federal Employment Agency | 2026-12-30 | read by hand | check of occupation codes | used |  | no own code for IT security |
 | Context | OTH annual report 2024/25, 'Daten und Fakten', press release 01.10.2026 | OTH Amberg-Weiden | 2026-12-06 | by hand | check of AI claims | used | 6 |  |
 
-35 sources: 28 used, 3 blocked, 3 left out, 1 partly used.
+37 sources: 30 used, 3 blocked, 3 left out, 1 partly used.

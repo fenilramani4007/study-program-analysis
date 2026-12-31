@@ -1,0 +1,7 @@
+candidate,reuse_check,master_reuse_pct,score_demand,score_jobs,score_competition,total,rank
+Cybersecurity,outside,31.0,62.5,80.0,60.0,67.5,1
+Medizininformatik,ok,50.0,47.5,20.0,90.0,52.5,2
+Robotics,ok,68.0,25.0,100.0,20.0,48.3,3
+Data Science,ok,69.0,80.0,60.0,0.0,46.7,4
+Energieinformatik,no benchmark,,40.0,0.0,90.0,43.3,5
+Games,ok,50.0,40.0,40.0,40.0,40.0,6

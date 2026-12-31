@@ -1,6 +1,6 @@
 # Documentation: method, results, limitations
 
-Status: 10.12.2026. All steps of the data analysis and the semester plan of the recommended programme are done. Open: the report.
+Status: 31.12.2026. All steps of the data analysis and the semester plan of the recommended programme are done; the method was repeated for a Master programme (section 5). Open: the report.
 
 ## 1. Approach
 
@@ -35,6 +35,7 @@ and a general one would not be really new.
 | Skilled-worker shortage | Federal Employment Agency (BA Statistik), Engpassanalyse, table download for 2019–2025 (30.12.2026); BA reports "Gemeldete Arbeitsstellen nach Berufen (Engpassanalyse)", Germany, July and December 2019; BA reports on IT jobs ("Arbeitsmarkt kompakt: IKT", June 2026; "Blickpunkt Arbeitsmarkt: Akademikerinnen und Akademiker – Informatik", August 2026) | official shortage score per occupation, Germany 2019–2025, Bavaria 2024–2025 (robustness tests, not scored); IT job market as context |
 | Future students | Conference of Education Ministers (KMK): forecast of first-years 2024–2035 (table annex, 17.09.2025); Dokumentation 251, forecast of school leavers 2025–2040; Klemm (2026) as a critical view | will there be students in Bavaria when a programme starts (context, not scored) |
 | Dropout | DZHW Brief 03/2020 and 05/2022, dropout rates of German Bachelor students by subject and type of university | risk of a programme (context, not scored) |
+| Master programmes (M.Sc.) | Destatis report table 21311-17 (Master students per subject, WS 2022/23–2025/26); DAAD list (Masters); one real Master curriculum per candidate (TH Deggendorf, HS Kempten, HS Coburg, HS Heilbronn / Univ. Heidelberg) | the same method for an M.Sc. (section 5) |
 | All sources in one table | source log with date, access method, use and status of every source, including the ones left out | `docs/data_inventory.md` (made by `src/data_inventory.py`) |
 | EMI staff | public staff page of EMI (subject area of each professor, December 2026) | can EMI teach it? (counts only, no names) |
 
@@ -477,7 +478,72 @@ Bachelorseminar and Bachelorarbeit in semester 7, 15 ECTS of electives.
   These show that the know-how is at the faculty and can serve as electives or as a base for the new modules.
 - **Open:** semester 1 has 33 ECTS and semester 5 has 27, as the 3-ECTS English module does not fit elsewhere.
 
-## 5. Comparison with the AI answers
+## 5. A Master programme (M.Sc.) with the same method (new 31.12.2026)
+
+The task allows a B.Sc. or an M.Sc. Our main result (B.Sc.) stays as it is. Here we repeat the method for a
+Master, with rules written before the results were computed (`src/master_analysis.py`).
+
+**Result: Cybersecurity again has the best market signals, but EMI could teach only 31 % of a real
+Cybersecurity Master, below the allowed 40–80 %. So a Cybersecurity Master is not realistic now.** It fits as a
+later step, once the B.Sc. has built the security modules and staff. Among the Masters that pass the reuse
+check, Data Science and Medizininformatik come first, both with clear weak points.
+
+**What changes for a Master.** A Master's students already have a Bachelor: EMI's own graduates and many
+international students. School leavers (KMK) and the G9 gap do not matter. Each criterion therefore gets data
+about Masters:
+
+| Criterion | B.Sc. (main result) | M.Sc. (this section) |
+|---|---|---|
+| Demand | German first-years 2019–2024 (Destatis) + NC share of hand-checked Bavarian programmes | Master students at universities of applied sciences WS 2022/23 → 2025/26 (Destatis report table 21311-17) + NC share of all public Masters in Germany (DAAD) |
+| Jobs | job ads, stellenmarkt.de, 10.12.2026 | the same job ads (an ad rarely asks for Bachelor or Master); test: BA shortage score at the Master level ("Experte") |
+| Competition | public on-campus Bachelors in Bavaria | public on-campus Masters in Bavaria (DAAD); Masters only for working people (part time, no full-time option) and the Bundeswehr University (officers only) are left out |
+| Reuse check | one real Bachelor curriculum vs EMI's Bachelor modules | one real Master curriculum vs EMI's 76 **Master** modules; a Bachelor module cannot count, it is a prerequisite |
+
+| Rank | Candidate | Demand | Jobs | Competition | Total | Master reuse |
+|---|---|---|---|---|---|---|
+| 1 | Cybersecurity | 62.5 | 80 | 60 | **67.5** | **31 %, outside** (TH Deggendorf, 8 core modules) |
+| 2 | Medizininformatik | 47.5 | 20 | 90 | 52.5 | 50 % (HS Heilbronn / Univ. Heidelberg, 4 core modules) |
+| 3 | Robotics | 25 | 100 | 20 | 48.3 | 68 % (TH Deggendorf, 11 core modules) |
+| 4 | Data Science | 80 | 60 | 0 | 46.7 | 69 % (HS Coburg, 8 core modules) |
+| 5 | Energieinformatik | 40 | 0 | 90 | 43.3 | no Master exists in Germany, no benchmark |
+| 6 | Games | 40 | 40 | 40 | 40.0 | 50 % (HS Kempten, 5 core modules) |
+
+| Candidate | Master students at HAWs 2022 → 2025 (proxy) | NC share, Germany | Public Masters: Bavaria / within 100 km / Germany | Taught in English |
+|---|---|---|---|---|
+| Cybersecurity | 10,500 → 15,413, +47 % (Informatik) | 12 % | 1 / 1 / 17 | 35 % |
+| Games | 12,171 → 17,119, +41 % (Informatik + Medieninformatik) | 0 % | 2 / 0 / 4 | 25 % |
+| Data Science | 898 → 1,142, +27 % (Statistik) | 37 % | 10 / 4 / 68 | 74 % |
+| Robotics | 2,325 → 2,454, +6 % (Mechatronik) | 18 % | 7 / 4 / 22 | 50 % |
+| Medizininformatik | 485 → 550, +13 % | 20 % | 0 / 0 / 5 | 0 % |
+| Energieinformatik | 1,256 → 1,447, +15 % (Regenerative Energien) | – | 0 / 0 / 0 | – |
+
+- **Demand:** Informatik Masters at HAWs grew by 47 % in three years, much faster than Bachelors. The table
+  does not split German and international students; OTH's own numbers (half of its students are international)
+  suggest that much of this growth is international. Cybersecurity again borrows the Informatik trend (a proxy).
+- **Competition:** Bavaria has only one public full-time Cybersecurity Master (THI, Sociotechnical Cybersecurity).
+  The Masters in Deggendorf and THI "Cybersecurity Engineer" are part-time for working people, HDBW is private,
+  the Bundeswehr University is for officers. Data Science has 10 public Masters in Bavaria.
+- **Reuse:** EMI's Master modules cover the basics of a Cybersecurity Master (Cybersicherheit, cryptography,
+  information and functional security, industrial communication), but not identity and access management,
+  hardware and post-quantum security, incident management or penetration testing: 4 of 8 core modules would be
+  completely new. Review: `data/manual/master_module_review.csv`.
+- **Tests (15: 7 weight versions, real distances, 7 data variants, `master_tests.csv`):** Cybersecurity is first in
+  13. It loses when jobs are left out (Medizininformatik first) and when only candidates that pass the reuse check
+  are ranked (Data Science first). Unlike the B.Sc., the BA shortage score keeps Cybersecurity first: at the
+  Master level its proxy (1.5) is close to the others (1.0–1.7).
+
+**What this means.** The Master analysis supports the B.Sc. recommendation from a second side: the market for
+Cybersecurity is also strong at Master level, and Bavaria has almost no full-time public Cybersecurity Master.
+But EMI does not have the Master-level security modules yet. The 8 new modules of the B.Sc. plan (section 4) and
+the staff they need would be the base for a later consecutive M.Sc. This order is our conclusion, not a
+measured result.
+
+**Limits of this section:** the demand table has only four years and counts all Master students, not first-years,
+German and international together; the Medizininformatik review rests on 4 core modules (one of five profiles,
+the one closest to EMI) and its first-choice handbook (FH Dortmund) was skipped because its robots.txt could not
+be read; the review is again by Claude, by name and, for the security modules, by content.
+
+## 6. Comparison with the AI answers
 
 | AI answer | Our data |
 |---|---|
@@ -490,7 +556,7 @@ Bachelorseminar and Bachelorarbeit in semester 7, 15 ECTS of electives.
 
 The verdict for each AI claim is in `baseline/summary.md`.
 
-## 6. Limitations and how we addressed them
+## 7. Limitations and how we addressed them
 
 | Limitation | Effect | What we did |
 |---|---|---|
@@ -516,8 +582,9 @@ The verdict for each AI claim is in `baseline/summary.md`.
 | Equal weights are our choice | Other weights change the order | Sensitivity test above |
 | A private Cybersecurity programme exists in Amberg itself (FOM) | Competes for local students | Not counted (public only), named here |
 | The semester plan is our own draft | EMI may order modules differently or need more lab time | Built only from the public module handbooks; every placement can be checked in the plan file |
+| The Master analysis uses other data than the B.Sc. (all Master students 2022–2025, German and international together) | Master demand mostly shows the international market | Kept apart from the main result; same criteria and rules; the reuse check uses EMI's Master modules only |
 | Candidates come from the AI answers | A field the AIs missed would not be scored | Searched all Destatis subjects with at least 500 first-years: no strong extra candidate for EMI |
 
-## 7. Still open
+## 8. Still open
 
 1. Final report (at most 10 pages).
