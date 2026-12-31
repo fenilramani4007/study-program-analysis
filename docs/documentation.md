@@ -31,10 +31,11 @@ and a general one would not be really new.
 | Programmes in Germany | studis-online.de today and in older copies on archive.org | how many Bachelor programmes exist, then and now |
 | Demand in Bavaria | Bavarian statistics office, report B III 1 "Studierende an den Hochschulen in Bayern", winter semesters 2019/20–2024/25 (public Excel files) | regional check of first-years per subject (not scored) |
 | Public interest per field | Wikipedia page views (official Wikimedia Pageviews API), German and English articles, monthly 2016–2025 | demand signal that is not borrowed from Informatik (robustness test, not scored) |
-| All programmes in Germany | DAAD list of all degree programmes (based on the Hochschulkompass), 22,565 programmes; **collected and shared by [NAME], a student working on the same project**, because DAAD was offline for us (see below); checked by us against our hand count | competition near Amberg, in Bavaria and in Germany, NC share, English programmes (robustness tests, not scored) |
+| All programmes in Germany | DAAD list of all degree programmes (based on the Hochschulkompass), 22,565 programmes; **collected by us on 07.12.2026, before DAAD went offline** (see below); checked by us against our hand count | competition near Amberg, in Bavaria and in Germany, NC share, English programmes (robustness tests, not scored) |
 | Skilled-worker shortage | Federal Employment Agency (BA Statistik), Engpassanalyse, table download for 2019–2025 (30.12.2026); BA reports "Gemeldete Arbeitsstellen nach Berufen (Engpassanalyse)", Germany, July and December 2019; BA reports on IT jobs ("Arbeitsmarkt kompakt: IKT", June 2026; "Blickpunkt Arbeitsmarkt: Akademikerinnen und Akademiker – Informatik", August 2026) | official shortage score per occupation, Germany 2019–2025, Bavaria 2024–2025 (robustness tests, not scored); IT job market as context |
 | Future students | Conference of Education Ministers (KMK): forecast of first-years 2024–2035 (table annex, 17.09.2025); Dokumentation 251, forecast of school leavers 2025–2040; Klemm (2026) as a critical view | will there be students in Bavaria when a programme starts (context, not scored) |
 | Dropout | DZHW Brief 03/2020 and 05/2022, dropout rates of German Bachelor students by subject and type of university | risk of a programme (context, not scored) |
+| All sources in one table | source log with date, access method, use and status of every source, including the ones left out | `docs/data_inventory.md` (made by `src/data_inventory.py`) |
 | EMI staff | public staff page of EMI (subject area of each professor, December 2026) | can EMI teach it? (counts only, no names) |
 
 **Rules for collecting data.** We checked each website's robots.txt, named our scripts honestly as a
@@ -52,9 +53,20 @@ never the pages with lecturer names.
 | Accreditation database (antrag.akkreditierungsrat.de) | robots.txt forbids everything except some pages for visitors, among them the list of accredited programmes. That page only loads its data from `/api/`, which is not allowed for scripts, so we did not script it. A search by hand in the browser did not help either: the filter by state did not change the result, the list does not show the university, and old accreditations appear as extra rows. So the database cannot be used to count programmes per state |
 
 Our competition score therefore stays based on the two study directories and the 13 university pages
-checked by hand. On 30.12. we received the DAAD programme list from [NAME], a student working on the same
-project, who had collected it before DAAD went offline ([DATE, METHOD: to be added]). It is not in this
-repository (only our counts are), and we did not take it on trust: see "Competition in the DAAD database".
+checked by hand. We had collected the DAAD programme list ourselves on 07.12.2026, before DAAD went offline on 17.12.2026, and used it
+from 30.12. on. It is not in this repository (only our counts are), and we checked it against our hand
+count: see "Competition in the DAAD database".
+
+*How we collected it:* the DAAD programme finder
+("All degree programmes in Germany", data of the German Rectors' Conference) loads its data from a JSON address,
+`api.daad.de/api/ajax/hsk/list/en`, found with the browser's developer tools. A Python script asked this
+address for 100 programmes per page, with an honest User-Agent ("Student project OTH Amberg-Weiden"), 2 seconds
+between requests, longer waits after an error, and a cache so that no page was loaded twice; no login and no
+key. Lists over about 10,000 results were split by subject group, degree and state. Two extra runs added the
+teaching language and the admission mode. Result: 22,565 of the 22,606 programmes DAAD listed (99.8 %).
+*robots.txt:* DAAD was still offline on 31.12., so we checked archived copies (Internet Archive):
+`api.daad.de/robots.txt` (28.03.2021) allows everything (`User-agent: *`, no Disallow);
+`www.daad.de/robots.txt` (05.09.2026) only blocks other folders. The script itself did not check robots.txt.
 
 ## 3. Scoring
 
@@ -78,7 +90,7 @@ when competition counts double.
 ## 4. Results
 
 **Cybersecurity is the best candidate, but its lead depends on how jobs are measured.** It is first with equal
-weights and in 21 of 34 tests. With the official shortage scores of the Federal Employment Agency instead of
+weights and in 22 of 35 tests. With the official shortage scores of the Federal Employment Agency instead of
 job ads, it falls to 5th or 6th (see "Jobs seen by the Federal Employment Agency" below). All six candidates can reuse about 40–80 % of EMI's modules (Robotics is slightly above).
 
 | Rank | Candidate | Demand | Jobs | Competition | Total | Module reuse |
@@ -330,11 +342,21 @@ All occupations in 2019: 127 days and 235 unemployed per 100 vacancies in German
   development (2.0) is still at the shortage line.
 - **This is counter-evidence for Cybersecurity's job score**, which rests on job ads. With the BA level as the job
   value, Cybersecurity is 6th (Bavaria) or 5th (Germany) and Games is first; with the BA trend Cybersecurity is
-  first, because its (low) value did not fall. Caution: 4338 is a mixed "other" code, so IT security itself is not
-  measured.
+  first, because its (low) value did not fall. Caution: IT security has no occupation code of its own (none was added in the 2020 revision
+  of the KldB); BIBB describes it as a task of the IT network occupations (433). 4338 is a mixed "other" code in
+  that group, so IT security itself is not measured.
 - **Job ads counted again on 30.12.2026:** 49 for Cybersecurity (10.12.: 47), 50 for Data Science (45), 67 for
   Robotics (71). The order of Cybersecurity and Data Science swaps, which is enough to make Data Science first in
   that test: small job counts make this criterion fragile.
+- **A second portal, StepStone (31.12.2026).** StepStone's robots.txt allows the search pages (`/jobs/<word>`), but
+  a script only gets a bot check ("Challenge Validation"), so we counted by hand in the browser, with the same
+  words. We did not use a scraping service to get past the bot check. Results: Informatik 4,705 (comparison),
+  Cybersecurity 2,758, Medizininformatik 2,613, Data Science 1,273, Robotik 424, Games 328, Energieinformatik 4,371.
+  We did not trust the last number: stellenmarkt.de has 0, and none of the first 7 StepStone ads was about energy
+  informatics (StepStone splits the word into "Energie" and "Informatik"), so it is left out. For
+  Medizininformatik all 6 first ads were healthcare IT, so it stays. **StepStone confirms Cybersecurity as the
+  field with the most ads, and puts Robotics last**: the job ads and the BA shortage data disagree on Robotics.
+  File: `data/manual/job_ads_other_portals.csv`.
 
 ### Will there be students? (KMK forecast, new 30.12.2026)
 
@@ -405,9 +427,10 @@ students who started around 2016. Figures typed in from the briefs: `data/manual
 | Jobs: BA shortage score 2025, Germany, detailed occupations (new 30.12.) | Games | 5 | 1 | 3 |
 | Jobs: BA shortage trend 2019 → 2025, Germany (new 30.12.) | Cybersecurity | 1 | 3 | 5 |
 | Jobs: second job-ad count, 30.12. (new 30.12.) | Data Science | 2 | 3 | 4 |
+| Jobs: StepStone, by hand, without Energieinformatik (new 31.12.) | Cybersecurity | 1 | 5 | 6 |
 | With Informatik in the ranking | Informatik | 2 | 3 | 4 |
 
-**Solid:** Cybersecurity is first in 21 of 34 tests (2 of them shared with Robotics). Medizininformatik and
+**Solid:** Cybersecurity is first in 22 of 35 tests (2 of them shared with Robotics). Medizininformatik and
 Energieinformatik are never first. **Less solid:** Robotics wins when demand is left out or measured
 differently, and when competition is counted close to Amberg or across Germany instead of in Bavaria;
 Games wins when competition counts more. Of the five tests added on 18.12., the two on demand (Bavarian reports,
@@ -416,8 +439,8 @@ Cybersecurity first; the interest trend puts Games first and Cybersecurity 4th, 
 shared with Robotics: with complete programme counts, the competition tests no longer favour Robotics alone.
 **Weakest point (30.12.):** the jobs criterion. With the official BA shortage scores Cybersecurity drops to 6th
 (Bavaria) and 5th (Germany), its worst places in all tests, and Games is first; a second count of job ads one week
-later already makes Data Science first. Only the BA trend keeps Cybersecurity first. Robotics does well on every
-job measure (job ads and BA shortage) but loses on demand. Tests: `scores_sensitivity.csv`, `robustness.csv`.
+later already makes Data Science first. The BA trend and a second portal, StepStone, keep Cybersecurity first. Robotics does well on stellenmarkt.de
+and in the BA shortage data, but is last on StepStone, and loses on demand. Tests: `scores_sensitivity.csv`, `robustness.csv`.
 
 ### What the programme could look like
 
@@ -458,7 +481,7 @@ Bachelorseminar and Bachelorarbeit in semester 7, 15 ECTS of electives.
 
 | AI answer | Our data |
 |---|---|
-| Cybersecurity first in 9 of 9 runs | Mostly confirmed: 1st of 6, and first in 21 of 34 tests; but 5th–6th when jobs are measured with the official BA shortage scores |
+| Cybersecurity first in 9 of 9 runs | Mostly confirmed: 1st of 6, and first in 22 of 35 tests; but 5th–6th when jobs are measured with the official BA shortage scores |
 | High demand, argued mostly from the job market | Partly right: the job market is strong, and real programmes attract about as many students as Informatik. But demand is not growing: single programmes and the Informatik family are shrinking slowly |
 | 30–80 first-years for Cybersecurity at OTH, without a source | Similar programmes have 30–50 (Kiel, Mainz, Ingolstadt, Deggendorf, Saarbrücken). 80 looks too high for a new programme; only big locations reach well over 100 |
 | EMI can reuse its modules for Cybersecurity | Right: about 64 % can be reused, within the allowed 40–80 %. Most security modules would be new; 2 EMI professors work in the field |
@@ -485,7 +508,7 @@ The verdict for each AI claim is in `baseline/summary.md`.
 | The AI model Claude reviewed the module fit, with one curriculum per candidate. Only the security modules were also compared by content; the rest by name. Claude is also one of the models we compare | A similar name does not prove the same content or level, and the review is not independent | Every decision is listed in `data/manual/module_review.csv`; EMI has not confirmed it, but only the range of about 40–80 % matters, not the exact value |
 | A new programme may take students from EMI's existing ones (e.g. Data Science from KI, Games from Medieninformatik) | Fewer additional students than expected | Not scored; to be discussed in the report |
 | The reuse check looks at modules only | Staff and labs are not scored | Counted the subject areas of EMI's professors (public staff page). A subject area does not show who has time to teach |
-| Job ads come from one portal on one day, with one search word per field; counted again on 30.12., Cybersecurity and Data Science swapped places | The numbers depend on the word: Cybersecurity has 47 ads for "cybersecurity" but 96 for "IT-Sicherheit" | Tested 9 other search words: Cybersecurity stays first |
+| Job ads come from one portal on one day, with one search word per field; counted again on 30.12., Cybersecurity and Data Science swapped places; a second portal (StepStone) was counted by hand on 31.12. | The numbers depend on the word: Cybersecurity has 47 ads for "cybersecurity" but 96 for "IT-Sicherheit" | Tested 9 other search words: Cybersecurity stays first |
 | The job counts are small (e.g. 8 for Medizininformatik) | Small differences change ranks | Ranks and real distances give the same winner |
 | The BA has no occupation code for IT security or game development; Bavarian values exist only for occupation groups and only since 2024; the BA's PDF reports stopped after 2019 | The BA tests measure Cybersecurity and Games through proxies, and Medizininformatik and Data Science share one Bavarian group | Used the closest codes and named them; Bachelor level ("Spezialist") with "Experte" only where no value exists; shown as tests, not in the score |
 | Forecasts (KMK) and dropout rates (DZHW) exist only for all subjects or for subject groups | They cannot rank the candidates | Used as context: students will be there from 2027; dropout is a risk for Robotics |

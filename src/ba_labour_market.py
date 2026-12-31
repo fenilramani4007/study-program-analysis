@@ -20,7 +20,8 @@ Source 2: BA reports "Gemeldete Arbeitsstellen nach Berufen (Engpassanalyse)", G
 
 Occupations: the KldB 2010 has no code for every study field, so we use the closest code (MAPPING).
   Cybersecurity: 4338 / group 433 (IT networks, administration ... "other specific activity"). IT security has
-    no code of its own; this is our closest match, a proxy (to be checked in the KldB list).
+    no code of its own: the 2020 revision of the KldB (BIBB list of changes) added none, and BIBB describes IT
+    security as a task of the IT network occupations (group 433). So 4338 / 433 is our closest match, a proxy.
   Games: software development (4341 / 434), a proxy: there is no code for game development.
 Level: a Bachelor leads to the BA level "Spezialist" (3), so we use it; if the BA shows no value for level 3
   (too few cases) we use "Experte" (4) and say so in the column level_used. Several codes: the mean.

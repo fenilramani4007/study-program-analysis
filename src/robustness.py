@@ -76,6 +76,12 @@ def variants(raw):
     yield "jobs: BA shortage trend 2019 -> 2025, Germany", raw.assign(**{JOBS: ba["germany_change_2019_2025"]})
     snap = pd.read_csv(DATA / "job_market_snapshots.csv").query("date == '2026-12-30'").set_index("candidate")
     yield "jobs: second job-ad count (30.12.2026)", raw.assign(**{JOBS: snap["jobs_value"].reindex(raw.index)})
+    # Added 31.12.2026: StepStone, counted by hand (scripts get a bot check). Energieinformatik is left out:
+    # StepStone splits the word, and none of the first 7 ads was about energy informatics (see the note column)
+    other = pd.read_csv(PROJECT_DIR / "data" / "manual" / "job_ads_other_portals.csv", sep=";")
+    stepstone = other[(other["portal"] == "StepStone") & (other["candidate"] != "Energieinformatik")]
+    yield "jobs: StepStone, by hand (31.12.2026)", raw.assign(
+        **{JOBS: stepstone.set_index("candidate")["ads"].reindex(raw.index)})
 
 
 def bavarian_trend(national):

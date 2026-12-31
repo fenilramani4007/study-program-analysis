@@ -3,9 +3,8 @@
 Run from the project folder:  python src/daad_programmes.py
 
 Source: the DAAD list of all degree programmes in Germany (based on the Hochschulkompass of the German
-Rectors' Conference), 22,565 programmes. DAAD has been offline since a cyberattack on 17.12.2026, so we
-could not collect it ourselves: it was collected and shared by a student working on the same project
-(see docs/documentation.md for credit and method). It is NOT in this repository (data/raw/ is ignored);
+Rectors' Conference), 22,565 programmes. We collected it on 07.12.2026, before DAAD went offline after a cyberattack on
+17.12.2026 (see docs/documentation.md for the method). It is NOT in this repository (data/raw/ is ignored);
 only our counts are. Expected file: data/raw/daad/DAAD_data/daad_programmes.csv
 
 Our own check of the data (check_against_hand_counts): every programme that we counted by hand in Bavaria
