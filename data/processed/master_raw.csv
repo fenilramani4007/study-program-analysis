@@ -1,0 +1,8 @@
+candidate,haw_master_students_2022,haw_master_students_2025,haw_master_change_pct,uni_master_change_pct,demand_proxy,bavaria_public_masters,near_100km_masters,germany_public_masters,nc_share_germany_pct,english_share_germany_pct,jobs_value,ba_experte_germany_2025,stepstone_ads,master_core_modules,master_reuse_pct,master_new_modules,reuse_check
+Informatik,10500.0,15413.0,46.8,27.3,Informatik,0,0,0,,,,,,,,,no benchmark
+Cybersecurity,10500.0,15413.0,46.8,27.3,Informatik,1,1,17,11.8,35.3,47.0,1.5,2758.0,8.0,31.0,4.0,outside
+Games,12171.0,17119.0,40.7,25.6,Informatik + Medieninformatik,2,0,4,0.0,25.0,22.0,1.7,328.0,5.0,50.0,2.0,ok
+Data Science,898.0,1142.0,27.2,27.1,Statistik,10,4,68,36.8,73.5,45.0,1.65,1273.0,8.0,69.0,2.0,ok
+Robotics,2325.0,2454.0,5.5,-10.4,Mechatronik,7,4,22,18.2,50.0,71.0,1.25,424.0,11.0,68.0,1.0,ok
+Medizininformatik,485.0,550.0,13.4,12.4,Medizinische Informatik,0,0,5,20.0,0.0,8.0,1.0,2613.0,4.0,50.0,1.0,ok
+Energieinformatik,1256.0,1447.0,15.2,91.6,Regenerative Energien,0,0,0,,,0.0,1.35,,,,,no benchmark

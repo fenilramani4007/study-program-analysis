@@ -1,0 +1,7 @@
+candidate,weights: equal,weights: demand x2,weights: without demand,weights: jobs x2,weights: without jobs,weights: competition x2,weights: without competition,real distances instead of ranks,demand: university Masters instead of HAW,demand: without NC share,"jobs: BA shortage, Master level (Experte)","jobs: StepStone, by hand (31.12.)",competition: within 100 km of Amberg,"competition: all of Germany, public",only candidates that pass the reuse check,times_rank_1
+Cybersecurity,1,1,1,1,3,1,1,1,1,1,1,1,1,1,,13
+Medizininformatik,2,3,3,4,1,2,5,4,3,3,5,2,4,6,2.0,1
+Robotics,3,4,2,2,6,4,3,2,4,5,6,6,5,3,4.0,0
+Data Science,4,2,6,3,4,6,2,5,5,5,4,4,3,4,1.0,1
+Energieinformatik,5,4,4,6,2,3,6,6,2,3,3,3,6,4,5.0,0
+Games,6,6,5,5,4,5,4,3,6,2,2,5,2,2,3.0,0

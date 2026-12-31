@@ -1,0 +1,38 @@
+Column1,Column2,Column3,Column4,Column5
+candidate,module_name,covered,emi_module,note
+Cybersecurity,Cybersecurity Fundamentals,yes,Cybersicherheit,"OT security, control systems, hacking basics"
+Cybersecurity,Security Engineering I,partly,Moderne Anwendungen der Kryptographie,"cryptography yes, secure coding and exploits no"
+Cybersecurity,Security Engineering II,no,,"ECC, post-quantum and hardware security, the crypto module is already used above"
+Cybersecurity,Secure Product Development for Industrial and Automotive Applications,partly,Grundlagen der Informationssicherheit & Funktionalen Sicherheit,security and safety in products
+Cybersecurity,Secure Operations and Maintenance,no,,"identity and access management, PKI, risk analysis"
+Cybersecurity,Industrial and Automotive Communication and Network Security,partly,Industrielle Kommunikationssysteme,"industrial networks yes, their security no"
+Cybersecurity,Security Incident Management,no,,"SIEM, incident response, forensics"
+Cybersecurity,Best Practise in Information Security Auditing,no,,"penetration testing, IEC 62443"
+Robotics,Robot Dynamics,no,,
+Robotics,Advanced Methods in Control Engineering,yes,Digitale Regelungstechnik,
+Robotics,Statistics and Machine Learning for Computer Vision,yes,Machine Learning,
+Robotics,Technical Project Management,partly,Projektmanagement und Medienrecht,project management of another programme (Educational Technology)
+Robotics,Embedded Systems,partly,Embedded Intelligence,"embedded ML, not microcontroller control"
+Robotics,Cross-Cultural Development for Engineers,yes,International Affairs & Intercultural Meeting,
+Robotics,Advanced Methods in Robotics,yes,Autonomous robots,specialisation Intelligent Robotics
+Robotics,Image Processing and Computer Vision,yes,Computer Vision and AI,specialisation Intelligent Robotics
+Robotics,Robot Modeling and Simulation,partly,Modellbasierte Entwicklung,specialisation Intelligent Robotics
+Robotics,Industrial Robotics and Automation,partly,Automatisierungssysteme,"automation without robots, specialisation Intelligent Robotics"
+Robotics,Intelligent Multi-Agent Systems,partly,Symbolic AI & Rule Based Agents,specialisation Intelligent Robotics
+Games,Algorithmen for Real Time Rendering,no,,
+Games,Datenvisualisierung,yes,Methoden der Visualisierung,
+Games,Computer Vision,yes,Computer Vision and AI,
+Games,Advanced Game Engineering,no,,
+Games,Mixed Reality,partly,Augmented/Virtual Reality in der Weiterbildung,"AR/VR for teaching, not engineering"
+Data Science,Mathematics and Multivariate Statistics,no,,"EMI's Mathematik Br�ckenkurs is a bridging course, not Master level"
+Data Science,Data Visualization,yes,Methoden der Visualisierung,
+Data Science,Deep Learning,yes,Deep Learning,
+Data Science,Data Mining,yes,Machine Learning,
+Data Science,Big Data und Cloud Computing,yes,Big Data Technologie,Cloud-Computing Technologie also exists
+Data Science,Werkzeuge und Programmierung f�r Data Science,partly,Programming Starter,"starter course, not Master level"
+Data Science,Datenmanagement,yes,Modern Databases and NoSQL,
+Data Science,Ethik der KI,no,,
+Medizininformatik,Biomedizinische Informatik 1,partly,Forschungsseminar,"research methods yes, project management and lab no"
+Medizininformatik,Medizin,no,,clinical medicine
+Medizininformatik,Profilqualifizierung Data Science,yes,Machine Learning,"profile Data Science (one of five profiles, the closest to EMI)"
+Medizininformatik,Profilergenzung Data Science,partly,Deep Learning,"profile Data Science, contents by name only"
