@@ -21,7 +21,7 @@ Made by `src/data_inventory.py`. Links and scripts: `data/processed/data_invento
 | Competition | Study directory studieren-studium.com | studieren-studium.com | 2026-12-05 | script (robots.txt checked, waits) | score (competition) | used | 130 |  |
 | Competition | Study directory studis-online.de, today and on archive.org | studis-online.de, Internet Archive | 2026-12-10 | by hand | test | used | 12 | programmes in Germany then and now |
 | Competition | 13 programme pages of Bavarian universities | universities | 2026-12-05 | by hand | score (check) | used | 75 |  |
-| Competition | DAAD list of all degree programmes (22,565) | DAAD (based on Hochschulkompass) | 2026-12-12 (by the student), 2026-12-30 (received) | shared by another student (JSON address behind the DAAD finder; robots.txt of api.daad.de allows all, archived copy 2021) | test | used | 173 | raw file not in the repo; checked against our hand count |
+| Competition | DAAD list of all degree programmes (22,565) | DAAD (based on Hochschulkompass) | 2026-12-07 (collected), 2026-12-30 (used) | collected by us (JSON address behind the DAAD finder; robots.txt of api.daad.de allows all, archived copy 2021) | test | used | 173 | raw file not in the repo; checked against our hand count |
 | Competition | DAAD programme finder, Wissenschaft weltoffen | DAAD | 2026-12-18, 2026-12-25 | - | - | blocked |  | offline after a cyberattack on 17.12.2026 |
 | Competition | Hochschulkompass | German Rectors' Conference | 2026-12-18, 2026-12-25 | - | - | blocked |  | HTTP 503 |
 | Competition | Accreditation database | Akkreditierungsrat | 2026-12-18 | browser by hand only | - | left out |  | robots.txt forbids /api/; list cannot be filtered by state |
@@ -31,7 +31,8 @@ Made by `src/data_inventory.py`. Links and scripts: `data/processed/data_invento
 | Modules | EMI staff page | OTH Amberg-Weiden | 2026-12-10 | by hand | feasibility | used | 37 | subject areas only, no names |
 | Jobs | stellenmarkt.de job ads, one word per field | stellenmarkt.de | 2026-12-10, 2026-12-30 | script (robots.txt checked, waits) | score (jobs, 10.12.); test (30.12.) | used | 14 |  |
 | Jobs | stellenmarkt.de, 9 other search words | stellenmarkt.de | 2026-12-10 | by hand | test | used | 16 |  |
-| Jobs | StepStone, Indeed | StepStone, Indeed | 2026-12-30 | - | - | left out |  | StepStone robots.txt forbids /work/ and /jobs/*?* for scripts; Indeed restricts many job paths; we kept one portal with one URL pattern; to be tried again on 31.12.2026 |
+| Jobs | StepStone job ads, one word per field | StepStone | 2026-12-31 | by hand in the browser (robots.txt allows /jobs/<word>, but scripts get a bot check) | test | partly used | 7 | Energieinformatik not used: broad word matching; no scraping service used to get past the bot check |
+| Jobs | Indeed | Indeed | 2026-12-31 | - | - | left out |  | robots.txt restricts many job paths; StepStone used as the second portal instead |
 | Jobs | BA job board API (jobboerse) | Federal Employment Agency | 2026-12 | - | - | left out |  | would need the app's key and identity (impersonation) |
 | Jobs | Engpassanalyse 2019-2025 (table download) | Federal Employment Agency (BA Statistik) | 2026-12-30 | download by hand | test | used | 142 | Bavaria only 2024-2025; no code for IT security or games |
 | Jobs | Reports 'Gemeldete Arbeitsstellen nach Berufen' 07/2019, 12/2019 | Federal Employment Agency | 2026-12-30 | download, typed in by hand | context | used | 17 | last PDF editions; later months 404 |
@@ -39,4 +40,4 @@ Made by `src/data_inventory.py`. Links and scripts: `data/processed/data_invento
 | Jobs | KldB 2010, revision 2020 (list of changes) | BIBB / Federal Employment Agency | 2026-12-30 | read by hand | check of occupation codes | used |  | no own code for IT security |
 | Context | OTH annual report 2024/25, 'Daten und Fakten', press release 01.10.2026 | OTH Amberg-Weiden | 2026-12-06 | by hand | check of AI claims | used | 6 |  |
 
-34 sources: 28 used, 3 blocked, 3 left out.
+35 sources: 28 used, 3 blocked, 3 left out, 1 partly used.

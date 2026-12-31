@@ -3,7 +3,7 @@
 Run from the project folder:  python src/data_inventory.py
 
 For each source: who publishes it, where it is, when we accessed it, HOW we got it (script, API, by hand,
-shared by another student), which script reads it, what it is used for (score, test, context, check) and its
+JSON address), which script reads it, what it is used for (score, test, context, check) and its
 status (used, partly used, left out, blocked). The column rows_in_output counts the rows of the processed file,
 so the table also shows how much data each source gave.
 
@@ -78,8 +78,8 @@ SOURCES = [
      "links in competition_analysis.py", "2026-12-05", "by hand", "competition_analysis.py",
      "competition_programs.csv", "score (check)", USED, ""),
     ("Competition", "DAAD list of all degree programmes (22,565)", "DAAD (based on Hochschulkompass)",
-     "https://api.daad.de/api/ajax/hsk/list/en", "2026-12-12 (by the student), 2026-12-30 (received)",
-     "shared by another student (JSON address behind the DAAD finder; robots.txt of api.daad.de allows all, "
+     "https://api.daad.de/api/ajax/hsk/list/en", "2026-12-07 (collected), 2026-12-30 (used)",
+     "collected by us (JSON address behind the DAAD finder; robots.txt of api.daad.de allows all, "
      "archived copy 2021)",
      "daad_programmes.py", "daad_competition.csv", "test", USED,
      "raw file not in the repo; checked against our hand count"),
@@ -105,9 +105,12 @@ SOURCES = [
      "job_market_snapshots.csv", "score (jobs, 10.12.); test (30.12.)", USED, ""),
     ("Jobs", "stellenmarkt.de, 9 other search words", "stellenmarkt.de", "https://www.stellenmarkt.de",
      "2026-12-10", "by hand", "data/manual/job_search_terms.csv", "", "test", USED, ""),
-    ("Jobs", "StepStone, Indeed", "StepStone, Indeed", "https://www.stepstone.de", "2026-12-30", "-", "-", "", "-",
-     LEFT, "StepStone robots.txt forbids /work/ and /jobs/*?* for scripts; Indeed restricts many job paths; "
-     "we kept one portal with one URL pattern; to be tried again on 31.12.2026"),
+    ("Jobs", "StepStone job ads, one word per field", "StepStone", "https://www.stepstone.de/jobs/<word>",
+     "2026-12-31", "by hand in the browser (robots.txt allows /jobs/<word>, but scripts get a bot check)",
+     "data/manual/job_ads_other_portals.csv", "", "test", PART,
+     "Energieinformatik not used: broad word matching; no scraping service used to get past the bot check"),
+    ("Jobs", "Indeed", "Indeed", "https://de.indeed.com", "2026-12-31", "-", "-", "", "-", LEFT,
+     "robots.txt restricts many job paths; StepStone used as the second portal instead"),
     ("Jobs", "BA job board API (jobboerse)", "Federal Employment Agency", "", "2026-12", "-", "-", "", "-", LEFT,
      "would need the app's key and identity (impersonation)"),
     ("Jobs", "Engpassanalyse 2019-2025 (table download)", "Federal Employment Agency (BA Statistik)",
