@@ -202,6 +202,25 @@ job ads, it falls to 5th or 6th (see "Jobs seen by the Federal Employment Agency
   - **Data Science is growing:** +59 % Bachelor students in Erlangen since 2021; in all of Bavaria from 11
     students (2016) to 750 (2025)
     ([Bavarian statistics office](https://www.statistik.bayern.de/presse/mitteilungen/2026/pm155/index.html)).
+  - **How many students could EMI expect?** The task asks which programme attracts the *most* students, so
+    we turn these numbers into a size. If we count only first-years and places, and leave out "all students"
+    (it counts every semester, so a young programme looks small next to an old Informatik programme),
+    the result is:
+
+    | Candidate | Size vs. Informatik at the same university | Universities | First-years per year (median, range) |
+    |---|---|---|---|
+    | Cybersecurity | 1.09 × | 3 | 45 (30–183, 6 programmes) |
+    | Robotics | 1.09 × | 1 | 44.5 (39–50, 2 programmes) |
+    | Data Science | 0.87 × | 1 | 51 (50–52, 2 programmes) |
+    | Medizininformatik | 0.49 × | 1 | 22.5 (1 programme) |
+    | Games | 0.29 × | 1 | 30 (20–40, 2 programmes) |
+
+    So a Cybersecurity Bachelor at EMI can expect about as many first-years as an Informatik programme,
+    roughly **40–50 a year**, starting at the lower end (new programmes: 31 in Mainz, 30 places in Kiel).
+    Robotics is the same size, but on one university only, and HS Hamm-Lippstadt filled 39 of its 64
+    Mechatronik places. Used as the demand value in the ranking, this like-for-like size gives the same
+    order as the test "Demand = size of real programmes" (Robotics 1st, Cybersecurity 2nd): the two tie on
+    size and Robotics has more job ads. Numbers: `python src/robustness.py` (printed at the end).
 
 - **Competition:** Bavaria has 5 public Cybersecurity Bachelors, 5 for Robotics, 3 for Games, 16 for Data
   Science and 25 for Informatik. We found none for Energieinformatik. A second directory confirms the
