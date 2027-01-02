@@ -15,10 +15,14 @@ from scoring import DATA, NOT_NEW, PROJECT_DIR, criterion_scores, rank_score, ra
 TREND, NC, COMP, JOBS = "german_change_5y_pct", "nc_share_pct", "bavaria_public_programmes", "jobs_value"
 
 
-def real_programme_size():
+def real_programme_size(like_for_like=False):
     """Size of a programme compared with Informatik at the SAME university (median per candidate).
-    Same location and reputation, so the difference comes from the field. Only 1-4 universities per candidate!"""
+    Same location and reputation, so the difference comes from the field. Only 1-4 universities per candidate!
+    like_for_like: use only first-years and places; 'all students' counts every semester of a programme and
+    (at large universities) makes a young programme look small next to an old Informatik programme."""
     df = pd.read_csv(PROJECT_DIR / "data" / "manual" / "programme_intake.csv", sep=";")
+    if like_for_like:
+        df = df[df["measure"] != "all students"]
     return (df["value"] / df["informatik_same_university"]).groupby(df["candidate"]).median()
 
 
@@ -129,3 +133,5 @@ if __name__ == "__main__":
     print(out.to_string())
     print("\n  programme size compared with Informatik at the same university:")
     print(real_programme_size().round(2).to_string())
+    print("\n  the same, first-years and places only:")
+    print(real_programme_size(like_for_like=True).round(2).to_string())
